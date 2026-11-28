@@ -7,7 +7,7 @@
   <rect x="10" y="10" width="860" height="440" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
 
   <text x="36" y="42" font-family="'Cinzel', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — SINTONÍA DE FORMANTES EN EL PASSAGGIO: VOCE APERTA vs. COPERTURA</text>
-  <text x="36" y="61" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Evolución del primer formante (F1) frente al segundo armónico (2f0) al ascender hacia el registro agudo (Sundberg)</text>
+  <text x="36" y="61" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Evolución del primer formante (F1) frente al segundo armónico (2f₀) al ascender hacia el registro agudo (Sundberg)</text>
   <line x1="36" y1="73" x2="844" y2="73" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
 
   <!-- Zona Passaggio (Mi4 - Fa#4) -->
@@ -48,14 +48,14 @@
   <!-- Anotaciones directas -->
   <line x1="420" y1="208" x2="345" y2="152" stroke="#1C1B19" stroke-width="0.9"/>
   <text x="340" y="144" text-anchor="end" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Choque en Voce Aperta</text>
-  <text x="340" y="158" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">2f0 cruza F1 fijo (~700 Hz) · Grito</text>
+  <text x="340" y="158" text-anchor="end" font-family="'Plus Jakarta Sans', 'Noto Serif', sans-serif" font-size="9.5" fill="#57534E">2f₀ cruza F1 fijo (~700 Hz) · Grito</text>
 
   <line x1="690" y1="144" x2="640" y2="112" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.6"/>
-  <text x="645" y="110" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600" fill="#57534E">2º armónico (2f0)</text>
+  <text x="645" y="110" font-family="'Plus Jakarta Sans', 'Noto Serif', sans-serif" font-size="9.5" font-weight="600" fill="#57534E">2º armónico (2f₀)</text>
 
   <line x1="560" y1="255" x2="610" y2="282" stroke="#881337" stroke-width="0.9"/>
-  <text x="615" y="280" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">Copertura (Aggiustamento)</text>
-  <text x="615" y="294" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Redondeo (/a/ → /ɔ/) ajusta F1 sin choque</text>
+  <text x="615" y="280" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">Copertura (Aggiustamento)</text>
+  <text x="615" y="294" font-family="'Plus Jakarta Sans', 'Noto Serif', sans-serif" font-size="9.5" fill="#57534E">Redondeo (/a/ → /ɔ/) ajusta F1 sin choque</text>
 
   <line x1="36" y1="365" x2="844" y2="365" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
   <text x="36" y="388" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">

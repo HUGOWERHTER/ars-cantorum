@@ -14,7 +14,7 @@ Durante el apogeo del Bel Canto italiano, cualquier deformación del semblante e
 
 ---
 
-## 1. La Tradición Clásica Italiana: La *Bocca Ridente* y el Decoro del Rostro
+## 1. La tradición clásica italiana: la *bocca ridente* y el decoro del rostro
 
 En las fuentes fundacionales de la escuela boloñesa del siglo XVIII, la postura de la boca era objeto de una vigilancia implacable. En sus *Opinioni de' cantori antichi e moderni* (1723), Pier Francesco Tosi advirtió con severidad a los maestros sobre la necesidad de corregir cualquier distorsión fisonómica:[^1]
 
@@ -28,7 +28,7 @@ Esta doctrina fue refrendada en el siglo XIX por maestros como Domenico Corri en
 
 ---
 
-## 2. La Reacción Romántica y el Nacimiento de la *Bocca a Tromba*
+## 2. La reacción romántica y el nacimiento de la *bocca a tromba*
 
 Hacia la segunda mitad del siglo XIX, las crecientes exigencias dinámicas de los teatros y la densificación de la plantilla orquestal provocaron una ruptura con la moderación dieciochesca. En Alemania y en diversas academias europeas, pedagogos influenciados por la búsqueda de timbres cavernosos y heroicos comenzaron a rechazar la *bocca ridente*, acusándola de producir voces excesivamente claras o carentes de peso dramático.
 
@@ -41,17 +41,17 @@ Como documentó Richard Miller en sus estudios comparativos de las escuelas naci
 
 ---
 
-## 3. Biomecánica Muscular: La Fascia Cigomática frente a los Músculos Maseteros
+## 3. Biomecánica muscular: la fascia cigomática frente a los músculos maseteros
 
 La anatomía moderna del complejo orofacial explica por qué la postura de la boca repercute directamente sobre la laringe. Como demuestran las investigaciones de Theodore Dimon y William Vennard, la musculatura de la mímica facial se divide en dos sistemas de acción antagónica sobre el tracto vocal:[^8]
 
-### 3.1. El Complejo Cigomático y Elevador (El Eje de la Sonrisa Noble)
+### 3.1. El complejo cigomático y elevador (el eje de la sonrisa noble)
 Los músculos *cigomático mayor*, *cigomático menor*, *elevador del ángulo de la boca* y *risorio* se insertan en los pómulos y elevan suavemente las comisuras labiales y las mejillas:
 - Esta ligera animación facial (el rostro atento o la sonrisa interior del Bel Canto) tensa suavemente la fascia facial anterior y eleva reflejamente el velo del paladar.
 - Crucialmente, neutraliza el peso de los músculos depresores del labio y desconecta la tensión de la base de la lengua.
 - Al permitir que la laringe permanezca en su eje de flotación, los pliegues vocales pueden bascular y elongarse con libertad para modular las frecuencias agudas.[^9]
 
-### 3.2. El Complejo Depresor y los Músculos Maseteros (La Trampa del Bostezo Forzado)
+### 3.2. El complejo depresor y los músculos maseteros (la trampa del bostezo forzado)
 Cuando el cantante fuerza la caída vertical de la mandíbula y abocina los labios:
 - Se activan con violencia los músculos *masetero*, *pterigoideo medial* y los depresores del labio inferior.
 - Como demostró Richard Miller, descender la mandíbula al extremo no abre la garganta; la comprime mecánicamente, ya que el hueso mandibular desciende empujando hacia atrás la masa lingual y el hueso hioides.[^10]
@@ -59,45 +59,45 @@ Cuando el cantante fuerza la caída vertical de la mandíbula y abocina los labi
 
 ---
 
-## 4. La Física Acústica: Longitud del Tracto y Acoplamiento de Formantes
+## 4. La física acústica: longitud del tracto y acoplamiento de formantes
 
 En su obra fundacional *The Science of the Singing Voice*, Johan Sundberg analizó mediante mediciones espectrográficas el impacto acústico de la configuración de los labios sobre los formantes vocálicos:[^11]
 
 El tracto vocal humano funciona acústicamente como un tubo resonador abierto en un extremo (los labios) y cerrado en el otro (las cuerdas vocales). Según las leyes de la resonancia de tubos semiabiertos, la frecuencia de los formantes depende de la **longitud efectiva del tubo** y del **área de apertura de sus extremos**:[^12]
 
-$$\text{Formante} \propto \frac{c}{4L}$$
+> **Formante ∝ *c* / (4*L*)**
 
-Donde $c$ es la velocidad del sonido y $L$ la longitud acústica del tracto vocal.
+Donde *c* es la velocidad del sonido y *L* la longitud acústica del tracto vocal.
 
-### 4.1. Acústica de la *Bocca Ridente*
-- Al retraer ligeramente los labios y elevar las comisuras, la longitud del tubo ($L$) se acorta levemente.
+### 4.1. Acústica de la *bocca ridente*
+- Al retraer ligeramente los labios y elevar las comisuras, la longitud del tubo (*L*) se acorta levemente.
 - El acortamiento del tracto eleva las frecuencias de todos los formantes, particularmente el segundo formante (F2) y el tercer formante (F3).
 - Esto inyecta luminosidad armónica (*chiaro*), facilita la inteligibilidad de las vocales anteriores ([e], [i]) y potencia la definición articulatoria de las consonantes.
 - Sin embargo, si la sonrisa se exagera hasta los extremos de la risa descarada, los formantes suben excesivamente, eliminando la profundidad grave (*scuro*) y produciendo una emisión chillona, estridente y blanca (*voce sguaiata*).[^13]
 
-### 4.2. Acústica de la *Bocca a Tromba*
-- Al proyectar los labios en embudo (*lip rounding*) y hundir la mandíbula, la longitud del tubo ($L$) se alarga sustancialmente.
+### 4.2. Acústica de la *bocca a tromba*
+- Al proyectar los labios en embudo (*lip rounding*) y hundir la mandíbula, la longitud del tubo (*L*) se alarga sustancialmente.
 - El alargamiento del tracto acústico induce un descenso generalizado de todos los formantes resonanciales (F1, F2, F3 y F4).
-- Si bien esto engrosa la percepción tímbrica y otorga una sensación ilusoria de peso dramático, destruye la energía armónica en la banda de 2.800 a 3.200 Hz: **el formante del cantante**.
+- Si bien esto engrosa la percepción tímbrica y otorga una sensación ilusoria de peso dramático, destruye la energía armónica en la banda de 2800 a 3200 Hz: **el formante del cantante**.
 - Sin este formante agudo concentrado, la voz pierde su capacidad de penetración acústica (*squillo*) y resulta absorbida por el tutti orquestal, obligando al intérprete a forzar la presión subglótica con grave riesgo de fatiga cordal.[^14]
 
 ---
 
-## 5. Matriz Comparativa: Las Dos Escuelas de la Conformación Bucal
+## 5. Matriz comparativa: las dos escuelas de la conformación bucal
 
-| Parámetro Técnico y Fisiológico | La Escuela de la Sonrisa (*Bocca Ridente*) | La Escuela del Bostezo (*Bocca a Tromba / Tubing*) |
+| Parámetro técnico y fisiológico | La escuela de la sonrisa (*bocca ridente*) | La escuela del bostezo (*bocca a tromba / tubing*) |
 | :--- | :--- | :--- |
-| **Configuración Labial y Facial** | Labios relajados; comisuras suavemente elevadas por los músculos cigomáticos. | Labios abocinados en círculo proyectado hacia adelante; rostro elongado. |
-| **Apertura Mandibular** | Descenso moderado y natural, condicionado por la vocal y la altura tonal. | Caída vertical extrema (*jaw drop*); maseteros en tensión isométrica. |
-| **Longitud Efectiva del Tracto** | Longitud fisiológica equilibrada; relación armónica entre boca y faringe. | Tracto acústico alargado artificialmente; volumen oral sobredimensionado. |
-| **Comportamiento Espectral** | Realce de F2 y preservación del clúster del *formante del cantante* (2.8–3.2 kHz). | Descenso uniforme de todos los formantes; atenuación severa de armónicos agudos. |
-| **Equilibrio Timbral** | *Chiaroscuro* canónico: fusión de brillo penetrante (*squillo*) y redondez. | Timbre oscuro, cavernoso, entubado y apelmazado (*Knödel*). |
-| **Inteligibilidad del Texto** | Máxima pureza fonética de las vocales y agilidad consonántica diáfana. | Vocales deformadas hacia la [u] o la [o]; consonantes lentas y pesadas. |
-| **Riesgo Fisiológico Principal** | Si se exagera: voz blanca, plana, laringe alta y pérdida de agudos heroicos. | Si se abusa: hiperpresión subglótica, fatiga maseterina y pérdida de proyección. |
+| **Configuración labial y facial** | Labios relajados; comisuras suavemente elevadas por los músculos cigomáticos. | Labios abocinados en círculo proyectado hacia adelante; rostro elongado. |
+| **Apertura mandibular** | Descenso moderado y natural, condicionado por la vocal y la altura tonal. | Caída vertical extrema (*jaw drop*); maseteros en tensión isométrica. |
+| **Longitud efectiva del tracto** | Longitud fisiológica equilibrada; relación armónica entre boca y faringe. | Tracto acústico alargado artificialmente; volumen oral sobredimensionado. |
+| **Comportamiento espectral** | Realce de F2 y preservación del clúster del *formante del cantante* (2,8–3,2 kHz). | Descenso uniforme de todos los formantes; atenuación severa de armónicos agudos. |
+| **Equilibrio timbral** | *Chiaroscuro* canónico: fusión de brillo penetrante (*squillo*) y redondez. | Timbre oscuro, cavernoso, entubado y apelmazado (*Knödel*). |
+| **Inteligibilidad del texto** | Máxima pureza fonética de las vocales y agilidad consonántica diáfana. | Vocales deformadas hacia la [u] o la [o]; consonantes lentas y pesadas. |
+| **Riesgo fisiológico principal** | Si se exagera: voz blanca, plana, laringe alta y pérdida de agudos heroicos. | Si se abusa: hiperpresión subglótica, fatiga maseterina y pérdida de proyección. |
 
 ---
 
-## 6. La Paradoja de la Geometría Facial en Escena
+## 6. La paradoja de la geometría facial en escena
 
 Frente a los extremismos del bostezo forzado y la sonrisa estirada, Richard Miller y la tradición italiana convergieron en un punto sutil:[^15] la boca no puede adoptar una forma fija para toda la tesitura. En el registro grave y medio, la discreción de la *bocca ridente* preserva la dicción y evita la fatiga; al ascender por encima del *passaggio*, la mandíbula necesita descender de forma elástica (*aggiustamento*) para sostener el acoplamiento acústico del primer formante, pero sin proyectar jamás los labios en trompeta ni perder el anclaje anterior de la lengua.[^16] [^17]
 
@@ -105,21 +105,21 @@ Como intuía Giovanni Battista Lamperti, toda rigidez visible en los labios o en
 
 ---
 
-[^1]: Pier Francesco Tosi, *Opinioni de' Cantori Antichi e Moderni* (Pág. 16).
-[^2]: Pier Francesco Tosi, *Opinioni de' Cantori Antichi e Moderni* (Pág. 17).
-[^3]: Giambattista Mancini, *Pensieri e Riflessioni Pratiche Sopra il Canto Figurato* (Pág. 34).
-[^4]: Giambattista Mancini, *Pensieri e Riflessioni Pratiche Sopra il Canto Figurato* (Pág. 35).
-[^5]: Domenico Corri, *The Singer's Preceptor - Vol. 1* (Pág. 12).
-[^6]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (Pág. 88).
-[^7]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (Pág. 89).
-[^8]: Theodore Dimon, *Anatomy of the Voice: An Illustrated Guide* (Pág. 85).
-[^9]: William Vennard, *Vennard William Singing The Mechanism And The Technic 1967* (Pág. 98).
-[^10]: Richard Miller, *Securing Baritone Bass Baritone And Bass Voices* (Pág. 64).
-[^11]: Johan Sundberg, *The Science of the Singing Voice* (Pág. 95).
-[^12]: Johan Sundberg, *The Science of the Singing Voice* (Pág. 96).
-[^13]: Ingo R. Titze, *Principles of Voice Production* (Pág. 215).
-[^14]: Johan Sundberg, *The Science of the Singing Voice* (Pág. 102).
-[^15]: Richard Miller, *The Structure of Singing - English Edition* (Pág. 75).
-[^16]: Richard Miller, *Securing Baritone Bass Baritone And Bass Voices* (Pág. 65).
-[^17]: Richard Miller, *The Structure of Singing - English Edition* (Pág. 76).
-[^18]: G. B. Lamperti, *Vocal Wisdom: Maxims of Giovanni Battista Lamperti* (Pág. 45).
+[^1]: Pier Francesco Tosi, *Opinioni de' cantori antichi, e moderni* (1723, p. 16).
+[^2]: Pier Francesco Tosi, *Opinioni de' cantori antichi, e moderni* (1723, p. 17).
+[^3]: Giambattista Mancini, *Pensieri, e riflessioni pratiche sopra il canto figurato* (1774, p. 34).
+[^4]: Giambattista Mancini, *Pensieri, e riflessioni pratiche sopra il canto figurato* (1774, p. 35).
+[^5]: Domenico Corri, *The Singer's Preceptor* (c. 1810, Vol. 1, p. 12).
+[^6]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (1997, p. 88).
+[^7]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (1997, p. 89).
+[^8]: Theodore Dimon, *Anatomy of the Voice: An Illustrated Guide* (2018, p. 85).
+[^9]: William Vennard, *Singing: The Mechanism and the Technic* (1967, p. 98).
+[^10]: Richard Miller, *Securing Baritone, Bass-Baritone, and Bass Voices* (2008, p. 64).
+[^11]: Johan Sundberg, *The Science of the Singing Voice* (1987, p. 95).
+[^12]: Johan Sundberg, *The Science of the Singing Voice* (1987, p. 96).
+[^13]: Ingo R. Titze, *Principles of Voice Production* (1994, p. 215).
+[^14]: Johan Sundberg, *The Science of the Singing Voice* (1987, p. 102).
+[^15]: Richard Miller, *The Structure of Singing* (1986, p. 75).
+[^16]: Richard Miller, *Securing Baritone, Bass-Baritone, and Bass Voices* (2008, p. 65).
+[^17]: Richard Miller, *The Structure of Singing* (1986, p. 76).
+[^18]: Giovanni Battista Lamperti, *Vocal Wisdom: Maxims of Giovanni Battista Lamperti* (1931, p. 45).

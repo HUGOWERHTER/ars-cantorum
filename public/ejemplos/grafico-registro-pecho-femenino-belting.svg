@@ -40,14 +40,14 @@
   <!-- FILA 3: BELTING CONTEMPORÁNEO -->
   <text x="90" y="248" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" fill="#1C1B19">3. BELTING CONTEMPORÁNEO (BROADWAY)</text>
   <rect x="120" y="256" width="510" height="24" fill="#1C1B19" fill-opacity="0.08" stroke="#1C1B19" stroke-width="1.3"/>
-  <text x="375" y="272" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11" font-weight="600" fill="#1C1B19">Extensión de M1 con F1 ≈ f0 (contacto &gt;65%) hasta Do5–Mi5</text>
+  <text x="375" y="272" text-anchor="middle" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11" font-weight="600" fill="#1C1B19">Extensión de M1 con F1 ≈ f₀ (contacto &gt; 65 %) hasta Do5–Mi5</text>
 
   <line x1="36" y1="365" x2="844" y2="365" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
-  <text x="36" y="388" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">
+  <text x="36" y="388" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
     <tspan font-weight="600">Lectura comparada:</tspan> Mientras la escuela victoriana suprimía el pecho y el belting lo extiende hasta Do5–Mi5 mediante
   </text>
-  <text x="36" y="406" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">
-    sintonía F1≈f0, el Bel Canto clásico (burdeos) usa M1 como cimiento grave y transiciona a M2 en Mi4–Fa4.
+  <text x="36" y="406" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    sintonía F1 ≈ f₀, el Bel Canto clásico (burdeos) usa M1 como cimiento grave y transiciona a M2 en Mi4–Fa4.
   </text>
   <text x="36" y="432" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · REGISTROS FEMENINOS (MARCHESI OP. 31 · MILLER · TITZE · LEBORGNE)</text>
 </svg>

@@ -14,14 +14,14 @@ Al oído poco atento, un **portamento** noble y un **glissando** perezoso pueden
 
 ---
 
-## 2. Anatomía Mecánica y Criterio Estético de los Tres Conceptos
+## 1. Anatomía mecánica y criterio estético de los tres conceptos
 
-### 2.1. El *Legato* Puro: Presión Subglótica Uniforme y Tránsito Instantáneo
+### 1.1. El *legato* puro: presión subglótica uniforme y tránsito instantáneo
 Para la tradición del Bel Canto, el *legato* no era un simple adorno, sino la piedra angular sobre la que descansaba toda la edificación vocal[^1]. Manuel García II definía la buena vocalización a partir de tres pilares: perfecta afinación, estricta igualdad en el valor de las notas y la unión suave y ligada de los sonidos (*legato*)[^2].
 
 En términos de fisiología acústica, el *legato* exige que la presión del aire subglótico se mantenga constante mientras los músculos intrínsecos de la laringe modifican instantáneamente la longitud y tensión de los pliegues vocales. Como observaba John Barnett en 1845, si dos notas están unidas por una ligadura (*slur*), no debe existir la menor interrupción del sonido, pero tampoco un arrastre pesado: el cambio de altura debe realizarse en un lapso temporal tan infinitesimal que la mente del oyente perciba una transición limpia y perfecta[^3].
 
-### 2.2. El *Portamento di Voce*: El Viaje Expresivo por los Microtonos
+### 1.2. El *portamento di voce*: el viaje expresivo por los microtonos
 A diferencia del *legato*, el *portamento* viaja deliberadamente por el espacio que separa a dos notas distantes. Sin embargo, los tratadistas históricos fueron inflexibles al advertir que este viaje no debía parecerse al arrastre quejumbroso de un carro (*strascino*)[^4].
 
 Robert Toft demuestra que, a comienzos del siglo XIX, maestros como Giacomo Ferrari (1818) y Domenico Corri definían el *portamento* como una manera de conducir la voz «con dignidad y gracia», donde el deslizamiento a través de las notas intermedias debía ser tan rápido, ligero y etéreo que pareciera un relámpago (*lightning glide*)[^5]. Rodolfo Celletti subraya este mismo principio al estudiar las óperas de Rossini: el *portamento* une los intervalos sin permitir que las notas intermedias adquieran peso o identidad tonal propia, garantizando que la voz repose en la nota de destino con absoluta firmeza[^6].
@@ -30,7 +30,7 @@ Históricamente se reconocen dos maneras fundamentales de ejecutarlo:
 1. **Portamento Anticipatorio (*Cercar la nota*):** El cantante, encontrándose sobre la vocal de la primera nota, se desliza rápidamente hacia la altura de la segunda en una fracción mínima antes de articular la nueva sílaba o consonante.
 2. **Portamento Directo o de Impulso:** La nota de partida se sostiene durante la práctica totalidad de su valor rítmico, y el salto expresivo se efectúa en el último suspiro del compás, cayendo de lleno sobre la nota superior o inferior.
 
-### 2.3. El *Glissando* Mecánico y el *Scooping* Involuntario: El Vicio Vocal
+### 1.3. El *glissando* mecánico y el *scooping* involuntario: el vicio vocal
 El término inglés *scooping* designa uno de los hábitos más perniciosos en el canto: el ataque de una nota abordándola varios semitonos por debajo de su frecuencia real y arrastrando la laringe hacia arriba hasta encontrar el tono.
 
 Richard Miller advierte que el *scooping* no es una elección artística, sino un síntoma de incompetencia técnica originado por tres fallos mecánicos fundamentales[^7]:
@@ -40,7 +40,7 @@ Richard Miller advierte que el *scooping* no es una elección artística, sino u
 
 ---
 
-## 3. Tabla Comparativa de Criterios Vocales
+## 2. Tabla comparativa de criterios vocales
 
 | Parámetro | *Legato* Puro | *Portamento di Voce* Belcantista | *Glissando / Scooping* (Defecto) |
 | :--- | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ Richard Miller advierte que el *scooping* no es una elección artística, sino u
 
 ---
 
-## 4. Ejemplo Comparativo en Partitura
+## 3. Ejemplo comparativo en partitura
 
 El siguiente gráfico contrasta visual y musicalmente los tres modos de aproximación sobre un salto melódico de quinta justa ascendente (Do4 a Sol4):
 
@@ -62,23 +62,23 @@ El siguiente gráfico contrasta visual y musicalmente los tres modos de aproxima
 
 ---
 
-## 5. Las Reglas del Buen Gusto: Respiración y Estilo según Manuel García y Rodolfo Celletti
+## 4. Las reglas del buen gusto: respiración y estilo según Manuel García y Rodolfo Celletti
 
 El empleo del *portamento* en las obras de Rossini, Bellini, Donizetti o Verdi estaba gobernado por severas leyes de buen gusto. Los maestros advertían constantemente que su empleo indiscriminado terminaba por arruinar las piezas, convirtiendo la interpretación en una caricatura lacrimógena.
 
-### 5.1. La Regla de Oro de Manuel García sobre la Respiración
+### 4.1. La regla de oro de Manuel García sobre la respiración
 Una de las prescripciones técnicas más valiosas de Manuel García II atañe a la relación entre el *portamento* y la toma de aire. En su tratado *Hints on Singing*, García establece una norma tajante:
 
 > *«Cuando dos notas están unidas por un portamento y es indispensable tomar aire entre ellas, el aire debe tomarse estrictamente después del portamento, jamás en el trayecto ni antes de iniciar la gracia»*[^9].
 
 García cita expresamente pasajes de la ópera *Sigismondo* de Rossini para demostrar que interrumpir el deslizamiento con una inspiración destruye la ilusión de continuidad melódica. El cantante debe deslizarse primero hacia la nota de llegada y, solo una vez que la voz ha alcanzado la nueva posición de reposo, renovar el aliento con ligereza para continuar la frase.
 
-### 5.2. Criterio Dramático: De la Nobleza de Bellini al Canto de Expresión
+### 4.2. Criterio dramático: de la nobleza de Bellini al canto de expresión
 Rodolfo Celletti recuerda que en las grandes cantilenas bellinianas (como en *Norma*, *I Puritani* o *La Sonnambula*), el *canto spianato* exigía una administración sumamente económica del *portamento*[^10]. Un salto interválico de sexta o séptima en Bellini adquiere una fuerza conmovedora si el cantante utiliza un portamento sutil en el punto culminante de la frase poética; pero si cada compás se interpreta con deslizamientos continuos, el estilo pierde su dignidad clásica y cae en el melodrama vulgar.
 
 ---
 
-## 6. La Zona Gris de la Interpretación Moderna
+## 5. La zona gris de la interpretación moderna
 
 Erradicar el *scooping* no debería obligar al cantante a renunciar al *portamento di voce*. La verdadera frontera técnica reside en el control: solo quien domina el ataque instantáneo del *legato* sobre una presión subglótica estable puede permitirse conducir la voz entre dos notas sin que el gesto parezca falta de afinación o descuido rítmico.
 
@@ -94,6 +94,6 @@ En la práctica actual de conservatorios y grabaciones, sin embargo, la línea e
 [^5]: Giacomo Ferrari, *Breve compendio sul canto* (1818), citado en Robert Toft, *Bel Canto: A Performer's Guide* (Pág. 73).
 [^6]: Rodolfo Celletti, *A History of Bel Canto* (Págs. 172, 182).
 [^7]: Richard Miller, *Solutions for Singers: Tools for Performers and Teachers* (Págs. 18, 137–139).
-[^8]: William Vennard, *Singing: The Mechanism and the Technic* (Págs. 77, 81).
+[^8]: William Vennard, *Singing: The Mechanism and the Technic* (1967, pp. 77, 81).
 [^9]: Manuel García II, *Hints on Singing* (Pág. 66).
 [^10]: Rodolfo Celletti, *A History of Bel Canto* (Págs. 90, 148).

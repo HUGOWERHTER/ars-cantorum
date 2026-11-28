@@ -14,30 +14,30 @@ El problema de esta ortodoxia no es solo estético; es histórico y fisiológico
 
 ---
 
-## 1. Qué Decían Realmente los Maestros Antiguos: Caccini, Bovicelli y Tosi
+## 1. Qué decían realmente los maestros antiguos: Caccini, Bovicelli y Tosi
 
-El origen del mito moderno según el cual "los antiguos prohibían el vibrato" proviene de una lectura descontextualizada de las advertencias que los tratadistas hacían contra los defectos vocales de su época[^2].
+El origen del mito moderno según el cual «los antiguos prohibían el vibrato» proviene de una lectura descontextualizada de las advertencias que los tratadistas hacían contra los defectos vocales de su época[^2].
 
 ![Anatomía del Vibrato](/ejemplos/grafico-vibrato-fisiologia.svg)
 
-### 1.1. Giovanni Battista Bovicelli (1594) y la Voz de Cabra
-En sus fundamentales *Regole, passaggi di musica*, Bovicelli dedica párrafos enteros a prevenir contra el **tremolo** descontrolado, al que califica de vicio insoportable que hace sonar al cantante *"como una cabra que bala en el establo"*[^3]. Bovicelli no estaba condenando la vibración natural y dulce de una voz sana, sino el trémolo convulsivo y rápido originado por la contracción espasmódica de la faringe y el velo. Por el contrario, exigía que la voz fuera *"viva, flexible y animada de un suave movimiento continuo"*.
+### 1.1. Giovanni Battista Bovicelli (1594) y la voz de cabra
+En sus fundamentales *Regole, passaggi di musica*, Bovicelli dedica párrafos enteros a prevenir contra el **tremolo** descontrolado, al que califica de vicio insoportable que hace sonar al cantante *«como una cabra que bala en el establo»*[^3]. Bovicelli no estaba condenando la vibración natural y dulce de una voz sana, sino el trémolo convulsivo y rápido originado por la contracción espasmódica de la faringe y el velo. Por el contrario, exigía que la voz fuera *«viva, flexible y animada de un suave movimiento continuo»*.
 
-### 1.2. Giulio Caccini (1601): El *Trillo* frente a la *Vibración Natural*
+### 1.2. Giulio Caccini (1601): el *trillo* frente a la vibración natural
 En el prólogo de *Le Nuove Musiche*, Caccini codifica las dos grandes gracias vocales de la monodia florentina: el **gruppo** (la alternancia rápida entre dos notas contiguas, antecesor del trino moderno) y el **trillo** (la repetición voluntaria y acelerada de una misma nota sobre la glotis)[^4]. 
 
 Caccini distingue con meridiana claridad entre este adorno voluntario percusivo y la cualidad tímbrica de la voz que emite el verso con nobleza afectiva. En ningún momento prescribe cantar notas sostenidas como líneas de madera muerta; el canto afectuoso barroco requería la **esclamazione** y el crecimiento dinámico, fenómenos imposibles de sostener con una laringe rígida y congelada.
 
-### 1.3. Pier Francesco Tosi (1723): La Condena de la *Voce Ballerina*
+### 1.3. Pier Francesco Tosi (1723): la condena de la *voce ballerina*
 En el siglo XVIII, Pier Francesco Tosi fustiga a los cantantes mediocres que exhiben una **voce ballerina** (voz tambaleante o trémula), señalando que aquel que no puede emitir un tono firme y bien apoyado cae en una oscilación grotesca que destruye la afinación[^5]. Pero una vez más, la queja de Tosi se dirige contra la oscilación excesiva e inestable (lo que hoy llamamos *wobble*), jamás contra la elasticidad vibratoria fisiológica.
 
 ---
 
-## 2. La Neurofisiología: Por qué el Straight-Tone Prolongado es Antinatural
+## 2. La neurofisiología: por qué el *straight-tone* prolongado es antinatural
 
 Desde el punto de vista de la foniatría contemporánea, la producción de una voz absolutamente carente de vibrato durante períodos prolongados representa un esfuerzo biomecánico antinatural[^6].
 
-Como ha documentado ampliamente Johan Sundberg en sus estudios electromiográficos, el vibrato libre (entre 5.5 y 6.5 Hz, con una amplitud aproximada de ±0.5 semitonos) no es algo que el cantante "fabrique" deliberadamente; es **lo que ocurre espontáneamente en el sistema vocal cuando se eliminan las tensiones musculares extrínsecas**[^7]. Esa oscilación refleja el ritmo intrínseco de descarga de las motoneuronas del sistema nervioso central sobre la musculatura laríngea.
+Como ha documentado ampliamente Johan Sundberg en sus estudios electromiográficos, el vibrato libre (entre 5,5 y 6,5 Hz, con una amplitud aproximada de ±0,5 semitonos) no es algo que el cantante «fabrique» deliberadamente; es **lo que ocurre espontáneamente en el sistema vocal cuando se eliminan las tensiones musculares extrínsecas**[^7]. Esa oscilación refleja el ritmo intrínseco de descarga de las motoneuronas del sistema nervioso central sobre la musculatura laríngea.
 
 Para cantar en *straight-tone* absoluto:
 1. El cantante debe forzar una **isometría rígida y continua** en el músculo cricotiroideo, impidiendo que responda a las micro-variaciones de presión subglótica.
@@ -46,19 +46,19 @@ Para cantar en *straight-tone* absoluto:
 
 ---
 
-## 3. Matriz Comparativa de las Emisiones Vocales
+## 3. Matriz comparativa de las emisiones vocales
 
-| Fenómeno Acústico | Voz Plana (*Straight-Tone*) | Vibrato Saludable Canónico | Oscilación Lenta (*Wobble*) | Trémolo Caprino (*Bleat*) |
+| Fenómeno acústico | Voz plana (*straight-tone*) | Vibrato saludable canónico | Oscilación lenta (*wobble*) | Trémolo caprino (*bleat*) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Frecuencia de Ciclos** | 0 Hz (inmóvil o rígida). | 5.5 a 6.5 Hz (armónica y regular). | Menor a 4.5 Hz (lenta y pesada). | Mayor a 7.5 Hz (rápida y nerviosa). |
-| **Extensión de Amplitud Tonal** | Nula (afinación estática). | ± 0.5 semitono (un cuarto de tono superior/inferior). | Excesiva (más de 1.5 a 2 semitonos de desviación). | Muy estrecha pero con modulación de intensidad brusca. |
-| **Causa Fisiológica** | Contracción isométrica fija; inhibición del reflejo natural. | Coordinación neuromuscular libre y elástica; soporte de *appoggio*. | Pérdida de antagonismo muscular; fatiga respiratoria o cordal. | Hiperaducción y constricción espasmódica suprahioidea. |
-| **Efecto en el Oído** | Sonido puro pero frío, instrumental, carente de vitalidad. | Calidez, redondez, timbre noble, riqueza de armónicos y calor humano. | Sensación de desafinación, voz envejecida o fuera de control. | Voz caprina, temblorosa, cómica o desagradable. |
-| **Juicio de los Tratados Antiguos** | Reservada a afectos muy específicos de miedo o muerte. | El estándar implícito de la emisión noble y sana. | Severamente condenada por Tosi como *voce ballerina*. | Condenada unánimemente por Bovicelli (1594) y Bacilly (1668). |
+| **Frecuencia de ciclos** | 0 Hz (inmóvil o rígida). | 5,5 a 6,5 Hz (armónica y regular). | Menor a 4,5 Hz (lenta y pesada). | Mayor a 7,5 Hz (rápida y nerviosa). |
+| **Extensión de amplitud tonal** | Nula (afinación estática). | ±0,5 semitono (un cuarto de tono superior/inferior). | Excesiva (más de 1,5 a 2 semitonos de desviación). | Muy estrecha pero con modulación de intensidad brusca. |
+| **Causa fisiológica** | Contracción isométrica fija; inhibición del reflejo natural. | Coordinación neuromuscular libre y elástica; soporte de *appoggio*. | Pérdida de antagonismo muscular; fatiga respiratoria o cordal. | Hiperaducción y constricción espasmódica suprahioidea. |
+| **Efecto en el oído** | Sonido puro pero frío, instrumental, carente de vitalidad. | Calidez, redondez, timbre noble, riqueza de armónicos y calor humano. | Sensación de desafinación, voz envejecida o fuera de control. | Voz caprina, temblorosa, cómica o desagradable. |
+| **Juicio de los tratados antiguos** | Reservada a afectos muy específicos de miedo o muerte. | El estándar implícito de la emisión noble y sana. | Severamente condenada por Tosi como *voce ballerina*. | Condenada unánimemente por Bovicelli (1594) y Bacilly (1668). |
 
 ---
 
-## 4. El Papel del Vibrato en la Polifonía y el Empaste Coral
+## 4. El papel del vibrato en la polifonía y el empaste coral
 
 Uno de los argumentos favoritos de los defensores del *straight-tone* es que en el coro polifónico las voces empastan mejor si no tienen vibrato. Si bien es cierto que cuatro solistas con un *wobble* desmedido son incapaces de afinar un acorde de Victoria o Gesualdo, la física acústica desmiente que la solución sea congelar el sonido[^9].
 
@@ -66,7 +66,7 @@ Cuando las voces cantan con un vibrato fisiológico estrecho y saludable (de mod
 
 ---
 
-## 5. La Paradoja Retórica del Canto Antiguo
+## 5. La paradoja retórica del canto antiguo
 
 La verdadera lección que dejaron los tratadistas del Renacimiento y del Barroco no es la prohibición del vibrato, sino su **gobernabilidad expresiva**: la voz histórica comenzaba una nota larga en *pianissimo* con una vibración casi imperceptible y, a medida que el aliento crecía en *messa di voce*, dejaba florecer la oscilación con la pasión del texto[^11]. El *straight-tone* absoluto no era el estado neutro de fonación, sino un recurso retórico excepcional reservado para el pasmo, la muerte o el frío paralizante (como en el célebre coro de Purcell en *King Arthur*).
 
@@ -74,14 +74,14 @@ Aquí surge la contradicción que ninguna partitura antigua resuelve por sí sol
 
 ---
 
-[^1]: Richard Miller, *On the Art of Singing* (Pág. 44).
-[^2]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (Pág. 144).
-[^3]: Giovanni Battista Bovicelli, *Regole, passaggi di musica* (Pág. 85).
-[^4]: Giulio Caccini, *Le Nuove Musiche* (Pág. 145).
-[^5]: Pier Francesco Tosi, *Opinioni de' Cantori Antichi e Moderni* (Pág. 129).
-[^6]: Ingo R. Titze, *Principles of Voice Production* (Pág. 402).
-[^7]: Johan Sundberg, *The Science of the Singing Voice* (Pág. 163).
-[^8]: Richard Miller, *The Structure of Singing - English Edition* (Pág. 168).
-[^9]: Johan Sundberg, *The Science of the Singing Voice* (Pág. 179).
-[^10]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (Pág. 146).
-[^11]: Domenico Corri, *The Singer's Preceptor* (Pág. 3).
+[^1]: Richard Miller, *On the Art of Singing* (1996, p. 44).
+[^2]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999, p. 144).
+[^3]: Giovanni Battista Bovicelli, *Regole, passaggi di musica* (1594), citado en James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999).
+[^4]: Giulio Caccini, *Le Nuove Musiche* (1601), citado en James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999).
+[^5]: Pier Francesco Tosi, *Opinioni de' cantori antichi, e moderni* (1723), citado en James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999).
+[^6]: Ingo R. Titze, *Principles of Voice Production* (1994).
+[^7]: Johan Sundberg, *The Science of the Singing Voice* (1987, p. 163).
+[^8]: Richard Miller, *The Structure of Singing* (1986, p. 168).
+[^9]: Johan Sundberg, *The Science of the Singing Voice* (1987, p. 179).
+[^10]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999, p. 146).
+[^11]: Domenico Corri, *The Singer's Preceptor* (c. 1810, Vol. 1, p. 3).

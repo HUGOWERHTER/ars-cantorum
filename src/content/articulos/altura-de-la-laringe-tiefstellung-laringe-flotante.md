@@ -14,7 +14,7 @@ Al contrastar ambas escuelas bajo la biomecánica del cabestrillo muscular larí
 
 ---
 
-## 1. El Surgimiento Histórico del *Tiefstellung*: De Stockhausen al Dogma Germánico
+## 1. El surgimiento histórico del *Tiefstellung*: de Stockhausen al dogma germánico
 
 A mediados del siglo XIX, al calor del crecimiento orquestal impulsado por Franz Liszt y Richard Wagner, la pedagogía vocal centroeuropea comenzó a buscar una mayor densidad tímbrica para sus cantantes. Julius Stockhausen (1826–1906), eminente barítono, alumno de Manuel García II y amigo íntimo de Johannes Brahms (quien compuso para él los *Magelone Lieder* y la parte solista del *Deutsches Requiem*), publicó en 1884 su influyente *Gesangsmethode*:[^1]
 
@@ -31,7 +31,7 @@ Como documentó exhaustivamente Richard Miller en sus investigaciones comparativ
 
 ---
 
-## 2. Biomecánica del Cabestrillo Laríngeo: La Trampa de la Raíz Lingual
+## 2. Biomecánica del cabestrillo laríngeo: la trampa de la raíz lingual
 
 Para comprender el daño fisiológico que provoca el *Tiefstellung*, es necesario examinar cómo se sostiene la laringe en el cuello. Como explican William Vennard y Theodore Dimon, la laringe no está clavada rígidamente al esqueleto, sino suspendida dinámicamente en el espacio por un complejo sistema antagónico de músculos extrínsecos denominado **el cabestrillo laríngeo** (*laryngeal suspensory sling*):[^5]
 
@@ -47,7 +47,7 @@ Al retroceder y empujar la raíz lingual hacia abajo:
 
 ---
 
-## 3. La Doctrina Clásica Italiana: *Inhalare la Voce* y Tracción Traqueal
+## 3. La doctrina clásica italiana: *inhalare la voce* y tracción traqueal
 
 Frente a la rigidez mecánica del *Tiefstellung*, la tradición del Bel Canto italiano concibió un principio biomecánico de asombrosa elegancia: la **laringe naturalmente baja y flotante** (*laringe fluttuante*).
 
@@ -59,7 +59,7 @@ En sus célebres aforismos, Giovanni Battista Lamperti subrayó la falacia de ma
 
 Asimismo, Francesco Lamperti advirtió que la depresión forzada de la nuez cansa prematuramente la voz y destruye el registro agudo:[^12]
 
-### 3.1. La Física de la Tracción Traqueal (*Tracheal Tug*)
+### 3.1. La física de la tracción traqueal (*tracheal tug*)
 La ciencia moderna ha validado la intuición empírica de los maestros italianos mediante el fenómeno de la **tracción traqueal** (*tracheal tug*), descrito minuciosamente por Ingo Titze y Barbara M. Doscher:[^13]
 
 La laringe no necesita ser empujada por la lengua ni por los músculos del cuello; desciende por sí misma de manera refleja durante una inhalación costo-diafragmática serena:
@@ -72,7 +72,7 @@ La laringe queda así situada en su posición óptima: baja, estable y con el tr
 
 ---
 
-## 4. Matriz Comparativa de las Escuelas Laríngeas
+## 4. Matriz comparativa de las escuelas laríngeas
 
 | Dimensión Funcional | Laringe Hiper-Elevada (*Escuela Blanca / Voix Claire*) | Depresión Forzada (*Tiefstellung Germánico*) | Laringe Flotante (*Escuela Clásica Italiana*) |
 | :--- | :--- | :--- | :--- |
@@ -84,29 +84,29 @@ La laringe queda así situada en su posición óptima: baja, estable y con el tr
 
 ---
 
-## 5. Criterios Prácticos y Límite del Descenso Laríngeo
+## 5. Criterios prácticos y límite del descenso laríngeo
 
-Para liberar la raíz lingual sin perder estabilidad vertical, Richard Miller y James C. McKinney proponen tres comprobaciones en el estudio: emitir arpegios en `[e]` o `[i]` con la punta de la lengua descansando sobre el labio inferior[^15] [^16], observar ante el espejo cómo la inhalación aromática (*inhalare la voce*) hace descender la nuez uno a dos centímetros sin retroceso lingual[^17], y detener el bostezo incipiente antes de que la base de la lengua deprima la epiglotis[^18].
+Para liberar la raíz lingual sin perder estabilidad vertical, Richard Miller y James C. McKinney proponen tres comprobaciones en el estudio: emitir arpegios en [e] o [i] con la punta de la lengua descansando sobre el labio inferior[^15] [^16], observar ante el espejo cómo la inhalación aromática (*inhalare la voce*) hace descender la nuez uno a dos centímetros sin retroceso lingual[^17], y detener el bostezo incipiente antes de que la base de la lengua deprima la epiglotis[^18].
 
 Con todo, incluso la tracción traqueal tiene un límite dinámico: conforme el cantante asciende hacia el agudo extremo o articula consonantes rápidas, la laringe tiende fisiológicamente a desplazarse unos milímetros respecto a su punto de reposo. **En tu experiencia con voces dramáticas o wagnerianas, ¿dónde sitúas el límite entre una estabilización baja legítima y el comienzo de una depresión forzada que apaga el *squillo*?**
 
 ---
 
-[^1]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (Pág. 41).
-[^2]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (Pág. 58).
-[^3]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (Pág. 42).
-[^4]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (Pág. 59).
-[^5]: William Vennard, *Vennard William Singing The Mechanism And The Technic 1967* (Pág. 104).
-[^6]: Theodore Dimon, *Anatomy of the Voice: An Illustrated Guide* (Pág. 112).
-[^7]: William Vennard, *Vennard William Singing The Mechanism And The Technic 1967* (Pág. 105).
-[^8]: Johan Sundberg, *The Science of the Singing Voice* (Pág. 383).
-[^9]: Giambattista Mancini, *Pensieri e Riflessioni Pratiche Sopra il Canto Figurato* (Pág. 30).
-[^10]: G. B. Lamperti, *Vocal Wisdom: Maxims of Giovanni Battista Lamperti* (Pág. 22).
-[^11]: G. B. Lamperti, *Vocal Wisdom: Maxims of Giovanni Battista Lamperti* (Pág. 23).
-[^12]: Francesco Lamperti, *Lamperti Francesco The Art Of Singing 1890* (Pág. 24).
-[^13]: Ingo R. Titze, *Principles of Voice Production* (Pág. 402).
-[^14]: Barbara M. Doscher, *The Functional Unity Of The Singing Voice* (Pág. 88).
-[^15]: James C. McKinney, *The Diagnosis and Correction of Vocal Faults* (Pág. 92).
-[^16]: Richard Miller, *The Structure of Singing - English Edition* (Pág. 168).
-[^17]: Richard Miller, *Solutions For Singers Tools For Performers And Teachers* (Pág. 123).
-[^18]: Richard Miller, *Solutions For Singers Tools For Performers And Teachers* (Pág. 124).
+[^1]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999, p. 41).
+[^2]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (1997, p. 58).
+[^3]: James Stark, *Bel Canto: A History of Vocal Pedagogy* (1999, p. 42).
+[^4]: Richard Miller, *National Schools of Singing: English, French, German, and Italian Techniques* (1997, p. 59).
+[^5]: William Vennard, *Singing: The Mechanism and the Technic* (1967, p. 104).
+[^6]: Theodore Dimon, *Anatomy of the Voice: An Illustrated Guide* (2018, p. 112).
+[^7]: William Vennard, *Singing: The Mechanism and the Technic* (1967, p. 105).
+[^8]: Johan Sundberg, *The Science of the Singing Voice* (1987).
+[^9]: Giambattista Mancini, *Pensieri, e riflessioni pratiche sopra il canto figurato* (1774, p. 30).
+[^10]: Giovanni Battista Lamperti, *Vocal Wisdom: Maxims of Giovanni Battista Lamperti* (1931, p. 22).
+[^11]: Giovanni Battista Lamperti, *Vocal Wisdom: Maxims of Giovanni Battista Lamperti* (1931, p. 23).
+[^12]: Francesco Lamperti, *The Art of Singing* (1890, p. 24).
+[^13]: Ingo R. Titze, *Principles of Voice Production* (1994).
+[^14]: Barbara M. Doscher, *The Functional Unity of the Singing Voice* (1994, p. 88).
+[^15]: James C. McKinney, *The Diagnosis and Correction of Vocal Faults* (1982, p. 92).
+[^16]: Richard Miller, *The Structure of Singing* (1986, p. 168).
+[^17]: Richard Miller, *Solutions for Singers: Tools for Performers and Teachers* (2004, p. 123).
+[^18]: Richard Miller, *Solutions for Singers: Tools for Performers and Teachers* (2004, p. 124).
