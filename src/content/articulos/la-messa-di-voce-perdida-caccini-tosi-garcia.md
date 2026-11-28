@@ -35,17 +35,17 @@ Para **Manuel García II** (*Hints on Singing*, 1894) y **Nicola Vaccai** (*Meto
 * **El relevo invisible M2 ↔ M1:** Como documenta **James Stark**, iniciar en *pp* exige una aducción fina gobernada por el músculo cricotiroideo (borde libre en M2); crecer hacia el *ff* supone reclutar progresivamente fibras del músculo tiroaritenoideo (M1) sin perder la longitud vocal; y volver al *pp* obliga a soltar masa sin que la glotis se desenganche.[^4]
 * **Inmovilidad aparente del filtro:** Si la boca o la faringe cambian bruscamente de molde entre el *piano* y el *forte*, el timbre se parte en dos voces distintas. La cobertura elástica sostiene el mismo *chiaroscuro* desde el susurro hasta el clímax.
 
-| Fase de la *Messa di Voce* | Ejecución Canónica | Fallo Técnico Moderno |
+| Fase de la *messa di voce* | Ejecución canónica | Fallo técnico moderno |
 | :--- | :--- | :--- |
-| **Inicio (`pp`)** | Cierre glótico limpio en M2 fino; sonido dulce pero con foco (*squillo* suave). | Ataque aspirado con aire residual o nota muda sin proyección. |
-| **Expansión (`pp → ff`)** | Aumento progresivo de masa TA y presión sin variar la altura laríngea. | Empuje brusco de pecho; la afinación tiende a subir o el vibrato se acelera. |
-| **Recogida (`ff → pp`)** | Cesión gradual de masa TA reteniendo el aliento (*appoggio* máximo). | **Quiebre vocal (*yodel*)**, calado de afinación o corte súbito del sonido. |
+| **Inicio (*pp*)** | Cierre glótico limpio en M2 fino; sonido dulce pero con foco (*squillo* suave). | Ataque aspirado con aire residual o nota muda sin proyección. |
+| **Expansión (*pp* → *ff*)** | Aumento progresivo de masa TA y presión sin variar la altura laríngea. | Empuje brusco de pecho; la afinación tiende a subir o el vibrato se acelera. |
+| **Recogida (*ff* → *pp*)** | Cesión gradual de masa TA reteniendo el aliento (*appoggio* máximo). | **Quiebre vocal (*yodel*)**, calado de afinación o corte súbito del sonido. |
 
 ---
 
 ## 3. La paradoja de la partitura muda
 
-Tanto **Bénigne de Bacilly** (1668) como **Tosi** advirtieron que nadie debe intentar la *messa di voce* antes de consolidar el *legato* y la estabilidad laríngea, pues forzarla sin base solo fabrica rigidez.[^5] Quien la aborda con madurez descubre pronto que el entrenamiento clave está en el camino inverso al instinto: practicar primero el *filato* descendente (`mf → pp`), sin soltar el sostén costal ni apagar la sonrisa interna del velo cuando el volumen baja al límite.
+Tanto **Bénigne de Bacilly** (1668) como **Tosi** advirtieron que nadie debe intentar la *messa di voce* antes de consolidar el *legato* y la estabilidad laríngea, pues forzarla sin base solo fabrica rigidez.[^5] Quien la aborda con madurez descubre pronto que el entrenamiento clave está en el camino inverso al instinto: practicar primero el *filato* descendente (*mf* → *pp*), sin soltar el sostén costal ni apagar la sonrisa interna del velo cuando el volumen baja al límite.
 
 Sin embargo, la partitura solo dibuja un ángulo que se abre y se cierra (`< >`); jamás especifica en qué milisegundo debe ceder la masa vocal, cuánto brillo sacrificar en el *piano* para que siga corriendo en la sala, ni si en una escena dramática conviene más un timbre velado que un hilo metálico. **En tu experiencia como cantante o docente, ¿qué te resulta más esquivo al enseñar o ejecutar una *messa di voce* en el agudo: sostener el núcleo del *pianissimo* inicial sin aire escapado, o evitar que la afinación cale durante el *diminuendo* final?**
 

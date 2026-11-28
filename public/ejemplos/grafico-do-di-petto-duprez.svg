@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-label="Revolución del Do de Pecho: Voix Mixte de Nourrit frente a Voce Coperta de Duprez">
   <defs>
     <style>
-      .title { font-family: 'Cinzel', Georgia, serif; font-size: 19px; font-weight: 700; fill: #1C1B19; letter-spacing: 0.6px; }
-      .subtitle { font-family: 'Newsreader', Georgia, serif; font-size: 13px; font-style: italic; fill: #1C1B19; opacity: 0.78; }
+      .title { font-family: 'Cinzel', 'Noto Serif', Georgia, serif; font-size: 19px; font-weight: 700; fill: #1C1B19; letter-spacing: 0.6px; }
+      .subtitle { font-family: 'Newsreader', 'Noto Serif', Georgia, serif; font-size: 13px; font-style: italic; fill: #1C1B19; opacity: 0.78; }
       .plate-num { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; fill: #881337; text-transform: uppercase; }
-      .sec-head { font-family: 'Cinzel', Georgia, serif; font-size: 13px; font-weight: 700; fill: #1C1B19; letter-spacing: 0.4px; }
-      .sec-head-acc { font-family: 'Cinzel', Georgia, serif; font-size: 13px; font-weight: 700; fill: #881337; letter-spacing: 0.4px; }
-      .lbl { font-family: 'Newsreader', Georgia, serif; font-size: 12.5px; fill: #1C1B19; }
-      .lbl-b { font-family: 'Newsreader', Georgia, serif; font-size: 12.5px; font-weight: 700; fill: #1C1B19; }
-      .lbl-acc { font-family: 'Newsreader', Georgia, serif; font-size: 12.5px; font-weight: 700; fill: #881337; }
-      .lbl-sm { font-family: 'Newsreader', Georgia, serif; font-size: 11px; fill: #1C1B19; opacity: 0.85; }
-      .mag { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10.5px; font-weight: 600; fill: #1C1B19; }
-      .mag-acc { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10.5px; font-weight: 700; fill: #881337; }
+      .sec-head { font-family: 'Cinzel', 'Noto Serif', Georgia, serif; font-size: 13px; font-weight: 700; fill: #1C1B19; letter-spacing: 0.4px; }
+      .sec-head-acc { font-family: 'Cinzel', 'Noto Serif', Georgia, serif; font-size: 13px; font-weight: 700; fill: #881337; letter-spacing: 0.4px; }
+      .lbl { font-family: 'Newsreader', 'Noto Serif', Georgia, serif; font-size: 12.5px; fill: #1C1B19; }
+      .lbl-b { font-family: 'Newsreader', 'Noto Serif', Georgia, serif; font-size: 12.5px; font-weight: 700; fill: #1C1B19; }
+      .lbl-acc { font-family: 'Newsreader', 'Noto Serif', Georgia, serif; font-size: 12.5px; font-weight: 700; fill: #881337; }
+      .lbl-sm { font-family: 'Newsreader', 'Noto Serif', Georgia, serif; font-size: 11px; fill: #1C1B19; opacity: 0.85; }
+      .mag { font-family: 'Plus Jakarta Sans', 'Noto Serif', sans-serif; font-size: 10.5px; font-weight: 600; fill: #1C1B19; }
+      .mag-acc { font-family: 'Plus Jakarta Sans', 'Noto Serif', sans-serif; font-size: 10.5px; font-weight: 700; fill: #881337; }
       .mag-muted { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 9.5px; fill: #1C1B19; opacity: 0.65; }
       .caption { font-family: 'Newsreader', Georgia, serif; font-size: 11.5px; fill: #1C1B19; opacity: 0.86; }
       .caption-b { font-family: 'Newsreader', Georgia, serif; font-size: 11.5px; font-weight: 700; fill: #1C1B19; }
@@ -39,7 +39,7 @@
   <rect width="880" height="500" fill="#FAF8F5"/>
   <rect x="12" y="12" width="856" height="476" fill="none" stroke="#DCD6CD" stroke-width="1"/>
   <text x="36" y="42" class="plate-num">LÁMINA XXIII · ESTÉTICA Y BIOMECÁNICA DEL TENOR</text>
-  <text x="36" y="66" class="title">El Do₄ de Guillaume Tell: Voix Mixte vs. Do di Petto</text>
+  <text x="36" y="66" class="title">El Do₅ de Guillaume Tell: Voix Mixte vs. Do di Petto</text>
   <text x="36" y="85" class="subtitle">París, 17 de abril de 1837: transición del mecanismo M2 al predominio M1 con cobertura acústica</text>
   <line x1="36" y1="98" x2="844" y2="98" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.3"/>
 
@@ -60,25 +60,25 @@
     <text x="115" y="145" font-family="'Newsreader', Georgia, serif" font-size="18" fill="#1C1B19">♯</text>
     <ellipse cx="140" cy="140" rx="8" ry="6" transform="rotate(-18 140 140)" fill="#1C1B19"/>
     <line x1="147" y1="140" x2="147" y2="190" class="ink-line"/>
-    <text x="140" y="242" text-anchor="middle" class="lbl-b">Fa♯₃ (Passaggio)</text>
+    <text x="140" y="242" text-anchor="middle" class="lbl-b">Fa♯₄ (Passaggio)</text>
     <text x="140" y="258" text-anchor="middle" class="mag-muted">~370 Hz · límite M1 abierto</text>
 
     <!-- Ascending slur / arrow -->
     <path d="M 162,130 Q 210,85 262,92" class="acc-dash" marker-end="url(#arr-acc)"/>
 
-    <!-- High C (Do4): two ledger lines above staff (y=124, y=108; note at y=108) -->
+    <!-- High C (Do5): two ledger lines above staff (y=124, y=108; note at y=108) -->
     <line x1="264" y1="124" x2="296" y2="124" class="ink-line"/>
     <line x1="264" y1="108" x2="296" y2="108" class="ink-line"/>
     <ellipse cx="280" cy="108" rx="9" ry="6.5" transform="rotate(-18 280 108)" fill="#881337"/>
     <line x1="288" y1="108" x2="288" y2="158" class="acc-line"/>
-    <text x="280" y="72" text-anchor="middle" class="lbl-acc">Do₄ («Suivez-moi!»)</text>
+    <text x="280" y="72" text-anchor="middle" class="lbl-acc">Do₅ («Suivez-moi!»)</text>
     <text x="280" y="88" text-anchor="middle" class="mag-acc">523 Hz (f₀)</text>
 
     <text x="190" y="284" text-anchor="middle" class="lbl-sm">El pasaje separa el pecho abierto del agudo heroico.</text>
   </g>
 
   <!-- Right Panel: Mechanistic & Acoustic Contrast -->
-  <text x="438" y="122" class="sec-head-acc">B. DOS RESPUESTAS AL MISMO DO₄</text>
+  <text x="438" y="122" class="sec-head-acc">B. DOS RESPUESTAS AL MISMO DO₅</text>
   <g transform="translate(438, 138)">
     <!-- Box 1: Nourrit -->
     <rect x="0" y="0" width="406" height="142" fill="none" stroke="#1C1B19" stroke-width="1"/>
@@ -99,7 +99,7 @@
     <text x="16" y="206" class="lbl-b">Mecanismo cordal:</text>
     <text x="150" y="206" class="lbl-acc">Tiroaritenoideo (M1) en el agudo</text>
     <text x="16" y="230" class="lbl-b">Acústica (F1 vs 2f₀):</text>
-    <text x="150" y="230" class="lbl-sm">F1 &lt; 2f₀ (cobertura) + squillo 2.8–3.2 kHz</text>
+    <text x="150" y="230" class="lbl-sm">F1 &lt; 2f₀ (cobertura) + squillo 2,8–3,2 kHz</text>
     <text x="16" y="254" class="lbl-b">Timbre resultante:</text>
     <text x="150" y="254" class="lbl-acc">Compacto, metálico, gran squillo</text>
     <text x="16" y="282" class="mag-acc">Abre la vía al tenor dramático verdiano (Manrico, Otello)</text>
