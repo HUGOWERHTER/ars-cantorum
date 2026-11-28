@@ -15,7 +15,7 @@ Durante buena parte del siglo XX, el teatro lírico impuso la estética contrari
 
 ---
 
-## 1. El Anacronismo del Literalismo Sinfónico
+## 1. El anacronismo del literalismo sinfónico
 
 La prohibición de ornamentar no nació en la época de Mozart ni de Rossini, sino cuando la estética sinfónica alemana de finales del siglo XIX y la era de las batutas autoritarias trasladaron las leyes de Beethoven, Brahms o Wagner al repertorio vocal italiano y barroco.
 
@@ -25,7 +25,7 @@ En un drama wagneriano, el tejido orquestal es cerrado y añadir notas altera la
 
 ---
 
-## 2. La Retórica Histórica frente al Papel Desnudo
+## 2. La retórica histórica frente al papel desnudo
 
 Los tratados antiguos no dejaban esa libertad al capricho ni al caos. **Pier Francesco Tosi** (1723) exigía que el oído del público reconociera primero el tema puro antes de escuchar su transformación; **Giambattista Mancini** (1774) insistía en que toda cadencia debía resolverse en un solo aliento; y **Domenico Corri** (c. 1810) enseñaba a variar el grado de adorno según el afecto del verso —apoyaturas ligadas para la súplica, divisiones rápidas para la cólera—.[^2]
 
@@ -40,7 +40,7 @@ Incluso cuando el propio Rossini se hartó de las exageraciones de divos indisci
 
 ---
 
-## 3. El Dilema que Ninguna Edición Crítica Resuelve
+## 3. El dilema que ninguna edición crítica resuelve
 
 Recuperar esa libertad exige hoy un equilibrio frágil: si se adorna sin conocer la armonía ni respetar el carácter dramático, se cae en el exhibicionismo vacío que ya condenaba **Tosi**; si no se toca una sola nota del papel por miedo a la crítica musicológica, se traiciona la estética viva del género.[^4]
 
@@ -48,7 +48,7 @@ Ninguna edición crítica puede decidir por sí sola cuánta ornamentación sopo
 
 ---
 
-[^1]: Philip Gossett, *Divas and Scholars: Performing Italian Opera* (Cap. "Ornamenting Rossini"), University of Chicago Press.
+[^1]: Philip Gossett, *Divas and Scholars: Performing Italian Opera* (Cap. «Ornamenting Rossini»), University of Chicago Press.
 [^2]: Pier Francesco Tosi, *Opinioni de' cantori antichi, e moderni* (1723); Giambattista Mancini, *Pensieri, e riflessioni pratiche sopra il canto figurato* (1774); Domenico Corri, *The Singer's Preceptor* (c. 1810); y Robert Toft, *With Passionate Voice*.
-[^3]: Luigi Ricci, *Variazioni, Cadenze e Tradizioni per Canto*, Ricordi; y *Bel Canto: A Performer's Guide*, p. 193–202.
+[^3]: Luigi Ricci, *Variazioni, Cadenze e Tradizioni per Canto*, Ricordi; y Robert Toft, *Bel Canto: A Performer's Guide*, pp. 193–202.
 [^4]: Martha Elliott, *Singing in Style: A Guide to Vocal Performance Practices*, Yale University Press.

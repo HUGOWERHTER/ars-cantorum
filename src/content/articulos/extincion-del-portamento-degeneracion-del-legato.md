@@ -49,7 +49,6 @@ Ninguna partitura indica exactamente en qué compás de Bellini o Donizetti conv
 
 ---
 
-### Referencias Bibliográficas
 
 [^1]: Pier Francesco Tosi, *Opinioni de' Cantori Antichi e Moderni* (Pág. 48).
 [^2]: Manuel Garcia II, *A Complete Treatise on the Art of Singing* (Pág. 52).

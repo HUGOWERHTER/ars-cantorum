@@ -86,7 +86,6 @@ En la práctica actual de conservatorios y grabaciones, sin embargo, la línea e
 
 ---
 
-## Referencias y Fuentes Documentales
 
 [^1]: Cornelius L. Reid, *A Dictionary of Vocal Terminology: An Analysis* (Págs. 55, 355).
 [^2]: Manuel García II, *Hints on Singing* (Pág. 28).

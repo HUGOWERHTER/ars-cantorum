@@ -15,7 +15,7 @@ Esa confusión entre la **naturalidad auditiva del fraseo** y la **mecánica ac�
 
 ---
 
-## 1. Lo que Confunde al Oído: La Ilusión de la «Voz Natural»
+## 1. Lo que confunde al oído: la ilusión de la «voz natural»
 
 ¿Por qué un médico que observaba la garganta de Caruso cada semana creyó que cantar era simplemente hablar con tono sostenido? Porque Marafioti reaccionó contra la afectación grotesca de los cantantes rígidos de su tiempo y admiró en Caruso una dicción tan limpia y espontánea que al público le parecía **conversacional**.[^2]
 
@@ -25,7 +25,7 @@ Sin embargo, que una voz suene natural al oído del espectador no significa que 
 
 ---
 
-## 2. Contraste Diagnóstico: Habla Cotidiana vs. Tracto Impostado
+## 2. Contraste diagnóstico: habla cotidiana frente a tracto impostado
 
 | Parámetro Físico | Habla Cotidiana (Sin Impostar) | Canto Lírico Impostado (*Chiaroscuro*) |
 | :--- | :--- | :--- |
@@ -38,7 +38,7 @@ El oído no entrenado suele confundir la **ligereza articulatoria** con la ausen
 
 ---
 
-## 3. La Zona Gris en el Estudio: Cuándo Sirve la Consigna y Cuándo Daña
+## 3. La zona gris en el estudio: cuándo sirve la consigna y cuándo daña
 
 Por eso la frase *«canta como hablas»* vive en una frontera delicada dentro del estudio. Usada con tacto para desbloquear consonantes duras, corregir vocales engoladas o devolver verdad al recitativo, resulta utilísima; tomada como método acústico completo para el repertorio lírico sin micrófono, deja al cantante desarmado y lo empuja a forzar las cuerdas vocales.
 

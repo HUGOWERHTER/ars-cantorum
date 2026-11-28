@@ -15,9 +15,9 @@ Frente a esa obsesión contemporánea por el volumen máximo, los maestros itali
 
 ---
 
-## 1. El Diálogo entre la Física del Tórax y el Precepto de Lamperti
+## 1. El diálogo entre la física del tórax y el precepto de Lamperti
 
-Cuando **Ingo R. Titze** analizó en *Principles of Voice Production* las fuerzas elásticas de la caja torácica, puso cifras exactas a lo que los antiguos maestros intuían por oído:[^2] por encima del 80–90% de la capacidad vital, los tejidos pulmonares y costales generan una **presión de retroceso elástico pasiva muy superior a la que necesita la fonación normal**.
+Cuando **Ingo R. Titze** analizó en *Principles of Voice Production* las fuerzas elásticas de la caja torácica, puso cifras exactas a lo que los antiguos maestros intuían por oído:[^2] por encima del 80–90 % de la capacidad vital, los tejidos pulmonares y costales generan una **presión de retroceso elástico pasiva muy superior a la que necesita la fonación normal**.
 
 El tórax sobrecargado intenta vaciarse de golpe, como un globo estirado al límite. Ante esa avalancha de presión subglótica, el cerebro ordena a los pliegues vocales y a las bandas ventriculares **hiperaducirse por reflejo** para frenar el chorro de aire. De ahí nace el nudo en la garganta antes siquiera de pronunciar la primera vocal.
 
@@ -25,11 +25,11 @@ El tórax sobrecargado intenta vaciarse de golpe, como un globo estirado al lím
 
 ---
 
-## 2. Economía Respiratoria frente a Sobrecarga (*Over-Breathing*)
+## 2. Economía respiratoria frente a sobrecarga (*over-breathing*)
 
-La escuela de Lamperti resumió la alternativa en una máxima célebre de *Vocal Wisdom*: *«No tomes jamás más aire del que puedas controlar con serenidad; la potencia nace de la resonancia, nunca de la cantidad de aire»*. Tomar entre un 60% y un 75% de aire de forma baja y silenciosa permite mantener vivo el tono inspiratorio (*appoggio*) sin disparar las fuerzas de colapso torácico.
+La escuela de Lamperti resumió la alternativa en una máxima célebre de *Vocal Wisdom*: *«No tomes jamás más aire del que puedas controlar con serenidad; la potencia nace de la resonancia, nunca de la cantidad de aire»*. Tomar entre un 60 % y un 75 % de aire de forma baja y silenciosa permite mantener vivo el tono inspiratorio (*appoggio*) sin disparar las fuerzas de colapso torácico.
 
-| Parámetro Aerodinámico | Inhalación Máxima (*Over-Breathing*) | Economía Belcantista (60–75% Capacidad) |
+| Parámetro aerodinámico | Inhalación máxima (*over-breathing*) | Economía belcantista (60–75 % capacidad) |
 | :--- | :--- | :--- |
 | **Nivel de ruido al inspirar** | Jadeo audible; sequedad instantánea en la mucosa. | Silenciosa, relajada y con apertura faríngea refleja. |
 | **Tensión en hombros y cuello** | Elevación clavicular y rigidez de esternocleidomastoideos. | Hombros inmóviles; expansión baja lateral y dorsal. |
@@ -40,7 +40,7 @@ Como recuerdan pedagogos contemporáneos como **Janice Chapman** y tratados hist
 
 ---
 
-## 3. El Límite entre la Medida Fisiológica y la Percepción del Cantante
+## 3. El límite entre la medida fisiológica y la percepción del cantante
 
 Aunque la ciencia puede medir la presión subglótica en centímetros de agua y el flujo en mililitros por segundo, el cantante en escena no siente porcentajes pulmonares: siente **cuándo el aire le sobra y le pesa**, o cuándo la toma mínima le permite apoyar la frase con ligereza.
 

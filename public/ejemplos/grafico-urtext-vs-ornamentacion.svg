@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;">
   <defs>
     <pattern id="hatchUrtext" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
       <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.9" stroke-opacity="0.2"/>
     </pattern>
   </defs>
-  <rect x="10" y="10" width="860" height="440" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+  <rect x="10" y="10" width="860" height="470" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
 
   <text x="36" y="42" font-family="'Cinzel', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — ARQUITECTURA DEL DA CAPO: LITERALISMO URTEXT vs. CO-CREACIÓN</text>
   <text x="36" y="61" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Evolución retórica de una frase belcantista entre la primera exposición (A) y su retorno variado (A')</text>
@@ -41,24 +41,24 @@
   <circle cx="655" cy="234" r="3" fill="#881337"/><circle cx="725" cy="238" r="3" fill="#881337"/><circle cx="795" cy="258" r="3" fill="#881337"/>
 
   <!-- Leader lines -->
-  <line x1="175" y1="264" x2="175" y2="294" stroke="#1C1B19" stroke-width="0.8"/>
-  <text x="175" y="308" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Exposición fiel</text>
-  <text x="175" y="322" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">El oído fija la melodía original</text>
+  <line x1="175" y1="264" x2="175" y2="296" stroke="#1C1B19" stroke-width="0.8"/>
+  <text x="175" y="312" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Exposición fiel</text>
+  <text x="175" y="328" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">El oído fija la melodía original</text>
 
-  <line x1="432" y1="246" x2="432" y2="294" stroke="#1C1B19" stroke-width="0.8"/>
-  <text x="432" y="308" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Inflexión prosódica</text>
-  <text x="432" y="322" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Apoyaturas y messa di voce</text>
+  <line x1="432" y1="246" x2="432" y2="296" stroke="#1C1B19" stroke-width="0.8"/>
+  <text x="432" y="312" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Inflexión prosódica</text>
+  <text x="432" y="328" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Apoyaturas y messa di voce</text>
 
-  <line x1="705" y1="240" x2="705" y2="294" stroke="#881337" stroke-width="0.9"/>
-  <text x="705" y="308" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">A' · Variación con discrezione</text>
-  <text x="705" y="322" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Divisiones y cadencia in un fiato</text>
+  <line x1="705" y1="240" x2="705" y2="296" stroke="#881337" stroke-width="0.9"/>
+  <text x="705" y="312" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">A' · Variación con discrezione</text>
+  <text x="705" y="328" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Divisiones y cadencia in un fiato</text>
 
-  <line x1="36" y1="365" x2="844" y2="365" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
-  <text x="36" y="388" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">
+  <line x1="36" y1="382" x2="844" y2="382" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="406" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">
     <tspan font-weight="600">Lectura estilística:</tspan> La partitura belcantista fija el esqueleto armónico (línea punteada en A'), pero espera que el cantante
   </text>
-  <text x="36" y="406" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">
+  <text x="36" y="424" font-family="'Newsreader', Georgia, serif" font-size="12" fill="#1C1B19">
     intensifique el afecto dramático en la repetición (curva burdeos) sin destruir la métrica ni el equilibrio armónico.
   </text>
-  <text x="36" y="432" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · ESTRUCTURA RETÓRICA DEL DA CAPO (TOSI 1723 · GOSSETT 2006)</text>
+  <text x="36" y="454" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · ESTRUCTURA RETÓRICA DEL DA CAPO (TOSI 1723 · GOSSETT 2006)</text>
 </svg>

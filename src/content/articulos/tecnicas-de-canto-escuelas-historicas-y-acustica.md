@@ -156,7 +156,6 @@ Con todo, el intérprete del siglo XXI afronta una exigencia inédita en la hist
 
 ---
 
-## Referencias Bibliográficas y Fuentes Canónicas
 
 [^1]: Richard Miller, *The Structure of Singing: System and Art in Vocal Technique* (Schirmer Books / Macmillan, Págs. 195–210); Johan Sundberg, *The Science of the Singing Voice* (Northern Illinois University Press, 1987, Págs. 116–130).
 [^2]: Cornelius L. Reid, *A Dictionary of Vocal Terminology: An Analysis* (Joseph Patelson Music House, Págs. 24, 385–388).

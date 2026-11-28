@@ -46,7 +46,7 @@ const canonicalURL = new URL(Astro.url.pathname, "https://www.arscantorum.com");
 		<!-- Google Fonts -->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 		
 		<style is:global>
 			:root {
@@ -66,7 +66,7 @@ const canonicalURL = new URL(Astro.url.pathname, "https://www.arscantorum.com");
 			}
 
 			body {
-				font-family: 'Newsreader', Georgia, serif;
+				font-family: 'Newsreader', 'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif;
 				background-color: var(--bg-body);
 				color: var(--text-main);
 				line-height: 1.8;
@@ -75,7 +75,7 @@ const canonicalURL = new URL(Astro.url.pathname, "https://www.arscantorum.com");
 			}
 
 			h1, h2, h3, h4 {
-				font-family: 'Newsreader', Georgia, serif;
+				font-family: 'Newsreader', 'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif;
 				letter-spacing: -0.01em;
 				color: #0f172a;
 				line-height: 1.28;
@@ -163,6 +163,16 @@ const canonicalURL = new URL(Astro.url.pathname, "https://www.arscantorum.com");
 				font-size: 0.95rem;
 				font-family: 'Plus Jakarta Sans', sans-serif;
 				color: #475569;
+			}
+
+			.footnotes::before {
+				content: "Referencias bibliográficas";
+				display: block;
+				font-family: 'Newsreader', 'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif;
+				font-size: 1.25rem;
+				font-weight: 600;
+				color: #0f172a;
+				margin-bottom: 1rem;
 			}
 
 			.footnotes h2, #footnote-label, .sr-only {
