@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;" role="img" aria-label="Comparación entre los hallazgos técnicos reales y los sesgos acústicos en las grabaciones de 1900">
+  <defs>
+    <pattern id="hatchGold" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.85" stroke-opacity="0.22"/>
+    </pattern>
+    <pattern id="hatchInk" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="460" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <text x="36" y="40" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — LA «EDAD DE ORO» (c. 1900) FRENTE AL CANTO MODERNO</text>
+  <text x="36" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Qué revelan los discos acústicos de Patti, Battistini y Caruso frente a los sesgos de la nostalgia</text>
+  <line x1="36" y1="71" x2="844" y2="71" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
+
+  <!-- COLUMNA IZQUIERDA: LO QUE SÍ PERDIMOS -->
+  <g transform="translate(36, 88)">
+    <rect x="0" y="0" width="392" height="296" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <rect x="0" y="0" width="392" height="32" fill="url(#hatchGold)"/>
+    <line x1="0" y1="32" x2="392" y2="32" stroke="#881337" stroke-width="0.9"/>
+    <text x="16" y="21" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337" letter-spacing="0.04em">I. VIRTUDES HISTÓRICAS VERIFICABLES</text>
+
+    <!-- Item 1 -->
+    <circle cx="20" cy="56" r="4" fill="#881337"/>
+    <text x="34" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Portamento y legato continuo</text>
+    <text x="34" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Unión de intervalos sin cortes silábicos (Patti, Battistini);</text>
+    <text x="34" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">uso expresivo de la apoyatura y el fraseo en arco largo.</text>
+    <line x1="16" y1="104" x2="376" y2="104" stroke="#1C1B19" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Item 2 -->
+    <circle cx="20" cy="122" r="4" fill="#881337"/>
+    <text x="34" y="125" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Agilidad transversal en voces pesadas</text>
+    <text x="34" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Sopranos wagnerianas y barítonos dramáticos (Lehmann,</text>
+    <text x="34" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Plançon) ejecutaban trinos, escalas y messa di voce.</text>
+    <line x1="16" y1="170" x2="376" y2="170" stroke="#1C1B19" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Item 3 -->
+    <circle cx="20" cy="188" r="4" fill="#881337"/>
+    <text x="34" y="191" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Libertad rítmica (tempo rubato clásico)</text>
+    <text x="34" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">El cantante «robaba» tiempo a la melodía sobre un pulso</text>
+    <text x="34" y="222" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">orquestal estable, sin rigidez metronómica de estudio.</text>
+    <line x1="16" y1="236" x2="376" y2="236" stroke="#1C1B19" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Item 4 -->
+    <circle cx="20" cy="254" r="4" fill="#881337"/>
+    <text x="34" y="257" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Inmediatez de la palabra y timbre natural</text>
+    <text x="34" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Menor oscurecimiento faríngeo artificial y dicción más</text>
+    <text x="34" y="287" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">cercana al habla noble (escuela de Caruso y Schipa).</text>
+  </g>
+
+  <!-- COLUMNA DERECHA: SESGOS Y MITOS -->
+  <g transform="translate(452, 88)">
+    <rect x="0" y="0" width="392" height="296" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="392" height="32" fill="url(#hatchInk)"/>
+    <line x1="0" y1="32" x2="392" y2="32" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="16" y="21" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19" letter-spacing="0.04em">II. SESGOS ACÚSTICOS Y MITOS</text>
+
+    <!-- Item 1 -->
+    <rect x="16" y="52" width="8" height="8" fill="#1C1B19"/>
+    <text x="34" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">El filtro de la bocina mecánica (1890–1925)</text>
+    <text x="34" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Solo captaba ~168–2000 Hz: suprimía los armónicos del</text>
+    <text x="34" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">formante del cantante (3 kHz) y redondeaba el timbre.</text>
+    <line x1="16" y1="104" x2="376" y2="104" stroke="#1C1B19" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Item 2 -->
+    <rect x="16" y="118" width="8" height="8" fill="#1C1B19"/>
+    <text x="34" y="125" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Velocidades de giro irregulares (74–82 rpm)</text>
+    <text x="34" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Reproducir discos antiguos a 78 rpm fijos suele subir</text>
+    <text x="34" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">el tono y acelerar el vibrato, falsificando el color real.</text>
+    <line x1="16" y1="170" x2="376" y2="170" stroke="#1C1B19" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Item 3 -->
+    <rect x="16" y="184" width="8" height="8" fill="#1C1B19"/>
+    <text x="34" y="191" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Diapasón histórico más bajo (La4 = 435 Hz)</text>
+    <text x="34" y="208" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">El diapason normal francés reducía la tensión laríngea</text>
+    <text x="34" y="222" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">frente al La4 = 440–444 Hz de las orquestas actuales.</text>
+    <line x1="16" y1="236" x2="376" y2="236" stroke="#1C1B19" stroke-opacity="0.12" stroke-width="0.8"/>
+
+    <!-- Item 4 -->
+    <rect x="16" y="250" width="8" height="8" fill="#1C1B19"/>
+    <text x="34" y="257" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12.5" font-weight="700" fill="#1C1B19">Desigualdad y defectos silenciados</text>
+    <text x="34" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">Los archivos muestran también afinación errática, cortes</text>
+    <text x="34" y="287" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.8" fill="#57534E">de aire y carreras agotadas por la gira permanente.</text>
+  </g>
+
+  <!-- PIE DE FIGURA -->
+  <line x1="36" y1="402" x2="844" y2="402" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="423" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-weight="600">Lectura crítica:</tspan> La «Edad de Oro» no fue una supremacía biológica irrepetible, sino una estética retórica de portamento y
+  </text>
+  <text x="36" y="440" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    agilidad cuya percepción moderna está filtrada por la física de la bocina acústica y el cambio del diapasón.
+  </text>
+  <text x="36" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · HISTORIA FONOGRÁFICA Y ACÚSTICA (SCOTT 1977 · PLEASANTS 1966 · LAURI-VOLPI 1955 · POTTER 2012)</text>
+</svg>
