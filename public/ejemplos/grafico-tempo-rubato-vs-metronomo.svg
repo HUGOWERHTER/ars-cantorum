@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;" role="img" aria-label="Comparación entre el tempo rubato clásico sobre pulso estable y la rigidez metronómica o distorsión del pulso">
+  <defs>
+    <pattern id="hatchBurg" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.85" stroke-opacity="0.22"/>
+    </pattern>
+    <pattern id="hatchDark" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="460" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <text x="36" y="40" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — TEMPO RUBATO CLÁSICO FRENTE A RIGIDEZ METRONÓMICA</text>
+  <text x="36" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Por qué «robar tiempo» (Tosi, Mozart, García) exigía un bajo orquestal estable y no un capricho del pulso</text>
+  <line x1="36" y1="71" x2="844" y2="71" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
+
+  <!-- PANEL SUPERIOR: RUBATO CLÁSICO (EL MODELO CANÓNICO) -->
+  <g transform="translate(36, 88)">
+    <rect x="0" y="0" width="808" height="142" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <rect x="0" y="0" width="808" height="28" fill="url(#hatchBurg)"/>
+    <line x1="0" y1="28" x2="808" y2="28" stroke="#881337" stroke-width="0.9"/>
+    <text x="16" y="19" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337" letter-spacing="0.04em">I. EL TEMPO RUBATO MELÓDICO (SIGLOS XVIII–XIX · TOSI, MOZART, GARCÍA)</text>
+
+    <!-- Línea del Canto (libre, flotante, compensada) -->
+    <text x="16" y="56" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">Voz / Melodía</text>
+    <text x="16" y="70" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">(retiene y recupera)</text>
+
+    <!-- Curva rubato compensada: parte en t=0, se retrasa suavemente, acelera y vuelve a coincidir en el cambio armónico -->
+    <path d="M 150,58 C 230,42 300,44 375,58 C 450,74 520,72 600,58 C 660,46 710,50 770,58" fill="none" stroke="#881337" stroke-width="2.1"/>
+    <circle cx="150" cy="58" r="4" fill="#881337"/>
+    <circle cx="375" cy="58" r="4" fill="#881337"/>
+    <circle cx="600" cy="58" r="4" fill="#881337"/>
+    <circle cx="770" cy="58" r="4" fill="#881337"/>
+
+    <text x="260" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" font-weight="600" fill="#881337">Retiene (acentúa)</text>
+    <text x="490" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" font-weight="600" fill="#881337">Devuelve el tiempo</text>
+
+    <!-- Línea del Acompañamiento (rigurosamente estable) -->
+    <text x="16" y="108" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Bajo / Orquesta</text>
+    <text x="16" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">(pulso regular)</text>
+
+    <line x1="150" y1="112" x2="770" y2="112" stroke="#1C1B19" stroke-width="1.6"/>
+    <!-- Pulsos equidistantes -->
+    <g stroke="#1C1B19" stroke-width="1.2">
+      <line x1="150" y1="104" x2="150" y2="120"/>
+      <line x1="262.5" y1="106" x2="262.5" y2="118"/>
+      <line x1="375" y1="104" x2="375" y2="120"/>
+      <line x1="487.5" y1="106" x2="487.5" y2="118"/>
+      <line x1="600" y1="104" x2="600" y2="120"/>
+      <line x1="770" y1="104" x2="770" y2="120"/>
+    </g>
+
+    <!-- Líneas verticales de encuentro armónico -->
+    <g stroke="#881337" stroke-width="0.9" stroke-dasharray="3,3" stroke-opacity="0.55">
+      <line x1="150" y1="58" x2="150" y2="112"/>
+      <line x1="375" y1="58" x2="375" y2="112"/>
+      <line x1="600" y1="58" x2="600" y2="112"/>
+      <line x1="770" y1="58" x2="770" y2="112"/>
+    </g>
+    <text x="375" y="133" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">Encuentro exacto en cada cambio armónico y final de frase</text>
+  </g>
+
+  <!-- PANEL INFERIOR: LAS DOS DESVIACIONES MODERNAS / TARDÍAS -->
+  <g transform="translate(36, 246)">
+    <!-- Izquierda: Distorsión romántica tardía -->
+    <rect x="0" y="0" width="394" height="140" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="394" height="28" fill="url(#hatchDark)"/>
+    <line x1="0" y1="28" x2="394" y2="28" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="14" y="19" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11" font-weight="700" fill="#1C1B19" letter-spacing="0.03em">II. DISTORSIÓN DEL PULSO (FINALES XIX–XX)</text>
+
+    <text x="16" y="54" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Voz y orquesta arrastradas juntas</text>
+    <path d="M 24,84 C 80,68 150,104 220,76 C 280,54 325,98 370,84" fill="none" stroke="#1C1B19" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <path d="M 24,96 C 80,80 150,116 220,88 C 280,66 325,110 370,96" fill="none" stroke="#57534E" stroke-width="1.2" stroke-dasharray="2,2"/>
+    <text x="16" y="126" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">Se confunde rubato con ralentizar o acelerar toda la masa sonora.</text>
+
+    <!-- Derecha: Tiranía metronómica actual -->
+    <rect x="414" y="0" width="394" height="140" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="414" y="0" width="394" height="28" fill="url(#hatchDark)"/>
+    <line x1="414" y1="28" x2="808" y2="28" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="428" y="19" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11" font-weight="700" fill="#1C1B19" letter-spacing="0.03em">III. METRÓNOMO RÍGIDO (REJILLA DIGITAL)</text>
+
+    <text x="430" y="54" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Canto encajonado en tiempos idénticos</text>
+    <line x1="438" y1="84" x2="784" y2="84" stroke="#1C1B19" stroke-width="1.6"/>
+    <g stroke="#1C1B19" stroke-width="1.2">
+      <line x1="438" y1="74" x2="438" y2="94"/>
+      <line x1="507" y1="74" x2="507" y2="94"/>
+      <line x1="576" y1="74" x2="576" y2="94"/>
+      <line x1="645" y1="74" x2="645" y2="94"/>
+      <line x1="714" y1="74" x2="714" y2="94"/>
+      <line x1="784" y1="74" x2="784" y2="94"/>
+    </g>
+    <text x="430" y="126" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">Uniformidad mecánica que anula el acento retórico y la apoyatura.</text>
+  </g>
+
+  <!-- PIE DE FIGURA -->
+  <line x1="36" y1="404" x2="844" y2="404" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="424" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-weight="600">Lectura estilística:</tspan> Ni el desorden del pulso ni la cuadrícula mecánica corresponden a la práctica de Mozart, Rossini o Verdi; el
+  </text>
+  <text x="36" y="441" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-style="italic">rubato</tspan> histórico vive en la tensión elástica entre una voz que respira con la palabra y una base armónica firme.
+  </text>
+  <text x="36" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · PRÁCTICA RÍTMICA HISTÓRICA (ZACCONI 1592 · TOSI 1723 · GARCÍA II 1847 · BROWN 1999)</text>
+</svg>
