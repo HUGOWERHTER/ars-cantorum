@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;" role="img" aria-label="Comparación clínica entre reposo vocal absoluto, rehabilitación activa con SOVT y reposo médico obligatorio">
+  <defs>
+    <pattern id="hatchBurg3" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.85" stroke-opacity="0.22"/>
+    </pattern>
+    <pattern id="hatchDark3" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="460" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <text x="36" y="40" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — RESPUESTA DE LA MUCOSA CORDAL: SILENCIO TOTAL VS. CARGA DOSIFICADA</text>
+  <text x="36" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Por qué la foniatría moderna distingue entre fatiga funcional (SOVT activo) y lesión aguda (pausa estricta)</text>
+  <line x1="36" y1="71" x2="844" y2="71" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
+
+  <!-- COLUMNA 1: SILENCIO PROLONGADO INDISCRIMINADO -->
+  <g transform="translate(36, 90)">
+    <rect x="0" y="0" width="256" height="292" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="256" height="32" fill="url(#hatchDark3)"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="128" y="21" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.8" font-weight="700" fill="#1C1B19">I. REPOSO ABSOLUTO SIN DIAGNÓSTICO</text>
+
+    <text x="16" y="58" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#1C1B19">Silencio total por rutina</text>
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Se prescribe ante cualquier fatiga o</text>
+    <text x="16" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">carraspeo sin laringoscopia previa.</text>
+    <line x1="16" y1="106" x2="240" y2="106" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="128" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Efecto fisiológico</text>
+    <text x="16" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Desacondicionamiento muscular.</text>
+    <text x="16" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Pérdida de coordinación TA/CT.</text>
+    <text x="16" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Miedo y tensión al retomar el canto.</text>
+    <line x1="16" y1="196" x2="240" y2="196" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="218" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Veredicto de Sataloff</text>
+    <text x="16" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">«Tan perjudicial para una carrera como</text>
+    <text x="16" y="250" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">cantar de forma imprudente».</text>
+    <text x="16" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" fill="#57534E">NO RESUELVE LA TÉCNICA CAUSANTE</text>
+  </g>
+
+  <!-- COLUMNA 2: CARGA DOSIFICADA Y SOVT (DESTACADA) -->
+  <g transform="translate(312, 90)">
+    <rect x="0" y="0" width="256" height="292" fill="none" stroke="#881337" stroke-width="1.3"/>
+    <rect x="0" y="0" width="256" height="32" fill="url(#hatchBurg3)"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#881337" stroke-width="0.9"/>
+    <text x="128" y="21" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.8" font-weight="700" fill="#881337">II. REHABILITACIÓN ACTIVA (SOVT)</text>
+
+    <text x="16" y="58" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#881337">Tracto semiocluido y reposo relativo</text>
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Tubos de fonación, [v], [z], trinos</text>
+    <text x="16" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">labiales y ejercicios suaves en dosis breves.</text>
+    <line x1="16" y1="106" x2="240" y2="106" stroke="#881337" stroke-opacity="0.2" stroke-width="0.8"/>
+
+    <text x="16" y="128" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Mecánica de descarga</text>
+    <text x="16" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Contrapresión supraglótica favorable.</text>
+    <text x="16" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Menor umbral de presión (PTP).</text>
+    <text x="16" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Menor impacto intercordal y mayor onda.</text>
+    <line x1="16" y1="196" x2="240" y2="196" stroke="#881337" stroke-opacity="0.2" stroke-width="0.8"/>
+
+    <text x="16" y="218" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">Indicación clínica</text>
+    <text x="16" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Fatiga muscular o de lámina propia,</text>
+    <text x="16" y="250" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">reacondicionamiento y calentamiento.</text>
+    <text x="16" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="700" fill="#881337">ESTÁNDAR EN FONIATRÍA ACTUAL</text>
+  </g>
+
+  <!-- COLUMNA 3: CUANDO SÍ PARAR -->
+  <g transform="translate(588, 90)">
+    <rect x="0" y="0" width="256" height="292" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="256" height="32" fill="url(#hatchDark3)"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="128" y="21" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.8" font-weight="700" fill="#1C1B19">III. PAUSA MÉDICA ESTRICTA</text>
+
+    <text x="16" y="58" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#1C1B19">Señales de alarma aguda</text>
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Dolor agudo súbito al cantar, pérdida</text>
+    <text x="16" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">repentina de agudos o afonía brusca.</text>
+    <line x1="16" y1="106" x2="240" y2="106" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="128" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Patología subyacente</text>
+    <text x="16" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Hemorragia submucosa del pliegue.</text>
+    <text x="16" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Desgarro epitelial o laringitis aguda.</text>
+    <text x="16" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">• Posoperatorio microquirúrgico breve.</text>
+    <line x1="16" y1="196" x2="240" y2="196" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="218" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Protocolo médico</text>
+    <text x="16" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">Conservación vocal inmediata y</text>
+    <text x="16" y="250" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#57534E">videolaringoestroboscopia urgente.</text>
+    <text x="16" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" fill="#1C1B19">BREVE, DIRIGIDA Y BAJO CONTROL</text>
+  </g>
+
+  <!-- PIE DE FIGURA -->
+  <line x1="36" y1="404" x2="844" y2="404" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="424" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-weight="600">Lectura clínica:</tspan> Salvo hemorragia o desgarro mucoso confirmado, el silencio absoluto prolongado debilita al atleta vocal; la
+  </text>
+  <text x="36" y="441" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    descarga aerodinámica mediante tracto semiocluido (SOVT) e hidratación sistémica acelera la recuperación funcional.
+  </text>
+  <text x="36" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · FONIATRÍA Y VOCOLOGÍA CLÍNICA (SATALOFF 2017 · MCCOY 2019 · LEBORGNE &amp; ROSENBERG 2014 · TITZE 2012)</text>
+</svg>
