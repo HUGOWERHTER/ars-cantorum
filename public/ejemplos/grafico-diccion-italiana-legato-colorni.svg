@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;" role="img" aria-label="Triángulo de las siete vocales puras del italiano y línea temporal de las consonantes dobles según Evelina Colorni">
+  <defs>
+    <pattern id="hatchBurg5" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.85" stroke-opacity="0.22"/>
+    </pattern>
+    <pattern id="hatchDark5" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="460" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <text x="36" y="40" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — ARQUITECTURA DEL ITALIANO CANTADO: 7 VOCALES Y LEGATO</text>
+  <text x="36" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Por qué las vocales puras y el manejo de las consonantes dobles sostienen la columna de aire (Colorni, 1970)</text>
+  <line x1="36" y1="71" x2="844" y2="71" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
+
+  <!-- PANEL IZQUIERDO: TRIÁNGULO DE LAS 7 VOCALES PURAS -->
+  <g transform="translate(36, 90)">
+    <rect x="0" y="0" width="380" height="292" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="380" height="30" fill="url(#hatchDark5)"/>
+    <line x1="0" y1="30" x2="380" y2="30" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="190" y="20" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11" font-weight="700" fill="#1C1B19">I. LAS SIETE VOCALES PURAS (IPA)</text>
+
+    <!-- Triángulo guía -->
+    <polygon points="75,78 305,78 190,236" fill="none" stroke="#1C1B19" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.45"/>
+
+    <!-- Eje etiquetas -->
+    <text x="75" y="56" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" fill="#57534E">ANTERIORES</text>
+    <text x="305" y="56" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" fill="#57534E">POSTERIORES</text>
+
+    <!-- [i] -->
+    <circle cx="75" cy="78" r="16" fill="#FAF8F5" stroke="#1C1B19" stroke-width="1.4"/>
+    <text x="75" y="83" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#1C1B19">[i]</text>
+    <text x="40" y="82" text-anchor="end" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#57534E">prima</text>
+
+    <!-- [u] -->
+    <circle cx="305" cy="78" r="16" fill="#FAF8F5" stroke="#1C1B19" stroke-width="1.4"/>
+    <text x="305" y="83" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#1C1B19">[u]</text>
+    <text x="340" y="82" text-anchor="start" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#57534E">uno</text>
+
+    <!-- [e] cerrada -->
+    <circle cx="114" cy="131" r="16" fill="url(#hatchBurg5)" stroke="#881337" stroke-width="1.4"/>
+    <text x="114" y="136" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#881337">[e]</text>
+    <text x="86" y="135" text-anchor="end" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#881337">beve</text>
+
+    <!-- [o] cerrada -->
+    <circle cx="266" cy="131" r="16" fill="url(#hatchBurg5)" stroke="#881337" stroke-width="1.4"/>
+    <text x="266" y="136" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#881337">[o]</text>
+    <text x="294" y="135" text-anchor="start" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#881337">sola</text>
+
+    <!-- [ɛ] abierta -->
+    <circle cx="152" cy="184" r="16" fill="#FAF8F5" stroke="#881337" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <text x="152" y="189" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#881337">[ɛ]</text>
+    <text x="124" y="188" text-anchor="end" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#57534E">meglio</text>
+
+    <!-- [ɔ] abierta -->
+    <circle cx="228" cy="184" r="16" fill="#FAF8F5" stroke="#881337" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <text x="228" y="189" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#881337">[ɔ]</text>
+    <text x="256" y="188" text-anchor="start" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#57534E">notte</text>
+
+    <!-- [a] -->
+    <circle cx="190" cy="236" r="16" fill="#FAF8F5" stroke="#1C1B19" stroke-width="1.4"/>
+    <text x="190" y="241" text-anchor="middle" font-family="'Charis SIL', 'Gentium Plus', 'Noto Serif', Georgia, serif" font-size="15" font-weight="700" fill="#1C1B19">[a]</text>
+    <text x="190" y="268" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-style="italic" font-size="10.5" fill="#57534E">camera (central abierta)</text>
+    <text x="190" y="284" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="8.8" fill="#881337">Distinción obligatoria cerrada / abierta en sílaba tónica</text>
+  </g>
+
+  <!-- PANEL DERECHO: REGLA DE LA CONSONANTE DOBLE (COLORNI P. 52) -->
+  <g transform="translate(436, 90)">
+    <rect x="0" y="0" width="408" height="292" fill="none" stroke="#881337" stroke-width="1.2"/>
+    <rect x="0" y="0" width="408" height="30" fill="url(#hatchBurg5)"/>
+    <line x1="0" y1="30" x2="408" y2="30" stroke="#881337" stroke-width="0.9"/>
+    <text x="204" y="20" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11" font-weight="700" fill="#881337">II. CONSONANTE DOBLE Y LEGATO («GUERRA!»)</text>
+
+    <!-- Caso correcto -->
+    <text x="18" y="60" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#881337">A. Emisión canónica (legato intacto)</text>
+    <rect x="18" y="72" width="242" height="30" fill="url(#hatchBurg5)" stroke="#881337" stroke-width="1.2"/>
+    <text x="139" y="92" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="12" font-weight="700" fill="#881337">gueeee — eeee — eeee</text>
+    <rect x="260" y="72" width="76" height="30" fill="#FAF8F5" stroke="#1C1B19" stroke-width="1.2"/>
+    <text x="298" y="91" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="700" fill="#1C1B19">rr</text>
+    <rect x="336" y="72" width="54" height="30" fill="url(#hatchBurg5)" stroke="#881337" stroke-width="1.2"/>
+    <text x="363" y="92" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="12" font-weight="700" fill="#881337">ra</text>
+    <text x="18" y="118" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">La vocal sostiene el tono; la doble consonante actúa al final.</text>
+
+    <!-- Caso incorrecto -->
+    <text x="18" y="154" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#1C1B19">B. Error frecuente (línea interrumpida)</text>
+    <rect x="18" y="166" width="58" height="30" fill="#FAF8F5" stroke="#1C1B19" stroke-width="1"/>
+    <text x="47" y="185" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" fill="#1C1B19">gue</text>
+    <rect x="76" y="166" width="260" height="30" fill="url(#hatchDark5)" stroke="#1C1B19" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="206" y="185" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" fill="#1C1B19">rr — rrrr — rrrr — rrrr</text>
+    <rect x="336" y="166" width="54" height="30" fill="#FAF8F5" stroke="#1C1B19" stroke-width="1"/>
+    <text x="363" y="185" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" fill="#1C1B19">ra</text>
+    <text x="18" y="212" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">Anticipar la consonante corta el flujo vocálico y la resonancia.</text>
+
+    <line x1="18" y1="229" x2="390" y2="229" stroke="#1C1B19" stroke-opacity="0.16" stroke-width="0.8"/>
+    <text x="18" y="250" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Raddoppiamento y consonantes dobles</text>
+    <text x="18" y="268" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">En palabras como ella [ˈella], inno [ˈinno] u otto [ˈɔtto], el tiempo</text>
+    <text x="18" y="281" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">extra se toma de la vocal previa sin perder el impulso del aire.</text>
+  </g>
+
+  <!-- PIE DE FIGURA -->
+  <line x1="36" y1="404" x2="844" y2="404" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="424" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-weight="600">Lectura fonética:</tspan> El italiano es el laboratorio ideal del Bel Canto porque sus siete vocales puras y su articulación ágil
+  </text>
+  <text x="36" y="441" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    minimizan los cambios bruscos del filtro acústico y convierten cada consonante doble en resorte expresivo del <tspan font-style="italic">legato</tspan>.
+  </text>
+  <text x="36" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · DICCIÓN Y ACÚSTICA (COLORNI 1970 · MILLER 1997 · WALL 1990 · LAMPERTI 1905)</text>
+</svg>
