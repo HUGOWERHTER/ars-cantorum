@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;" role="img" aria-label="Linaje técnico de Manuel García II a Julius Stockhausen y adaptación del Bel Canto a la fonética del Lied alemán">
+  <defs>
+    <pattern id="hatchBurg6" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.85" stroke-opacity="0.22"/>
+    </pattern>
+    <pattern id="hatchDark6" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="460" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <text x="36" y="40" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — EL PUENTE GARCÍA II → STOCKHAUSEN EN EL LIED ALEMÁN</text>
+  <text x="36" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Cómo Julius Stockhausen (1884) trasladó el legato y la estabilidad laríngea del Bel Canto a la fonética alemana</text>
+  <line x1="36" y1="71" x2="844" y2="71" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
+
+  <!-- PANEL SUPERIOR: LINAJE HISTÓRICO -->
+  <g transform="translate(36, 88)">
+    <!-- Caja 1: García II -->
+    <rect x="0" y="0" width="230" height="92" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="230" height="24" fill="url(#hatchDark6)"/>
+    <line x1="0" y1="24" x2="230" y2="24" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="115" y="16" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.2" font-weight="700" fill="#1C1B19">MANUEL GARCÍA II (PARÍS)</text>
+    <text x="115" y="44" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Traité complet (1840–1847)</text>
+    <text x="115" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">Coup de glotte limpio, agilidad,</text>
+    <text x="115" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">laringe flexible y timbre claro/oscuro.</text>
+
+    <!-- Flecha 1 -->
+    <line x1="230" y1="46" x2="284" y2="46" stroke="#881337" stroke-width="1.5"/>
+    <polygon points="284,41 294,46 284,51" fill="#881337"/>
+
+    <!-- Caja 2: Stockhausen (DESTACADA) -->
+    <rect x="294" y="0" width="244" height="92" fill="none" stroke="#881337" stroke-width="1.3"/>
+    <rect x="294" y="0" width="244" height="24" fill="url(#hatchBurg6)"/>
+    <line x1="294" y1="24" x2="538" y2="24" stroke="#881337" stroke-width="0.9"/>
+    <text x="416" y="16" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.2" font-weight="700" fill="#881337">JULIUS STOCKHAUSEN (1884)</text>
+    <text x="416" y="44" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">Gesangsmethode (Fráncfort)</text>
+    <text x="416" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">Lunge · Kehlkopf · Ansatzrohr:</text>
+    <text x="416" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">cambiar vocal sin cortar el tono ni fijar la laringe.</text>
+
+    <!-- Flecha 2 -->
+    <line x1="538" y1="46" x2="592" y2="46" stroke="#881337" stroke-width="1.5"/>
+    <polygon points="592,41 602,46 592,51" fill="#881337"/>
+
+    <!-- Caja 3: Repertorio -->
+    <rect x="602" y="0" width="206" height="92" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="602" y="0" width="206" height="24" fill="url(#hatchDark6)"/>
+    <line x1="602" y1="24" x2="808" y2="24" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="705" y="16" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.2" font-weight="700" fill="#1C1B19">LIED Y ORATORIO ALEMÁN</text>
+    <text x="705" y="44" text-anchor="middle" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="600" fill="#1C1B19">Schubert · Schumann · Brahms</text>
+    <text x="705" y="62" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">Estreno íntegro de Die schöne Müllerin</text>
+    <text x="705" y="76" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#57534E">(1856) y Magelone Lieder / Requiem.</text>
+  </g>
+
+  <!-- PANEL INFERIOR: 3 ADAPTACIONES FONÉTICAS SIN PERDER EL LEGATO -->
+  <g transform="translate(36, 200)">
+    <rect x="0" y="0" width="808" height="186" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="808" height="28" fill="url(#hatchDark6)"/>
+    <line x1="0" y1="28" x2="808" y2="28" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="16" y="19" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="11" font-weight="700" fill="#1C1B19">SÍNTESIS TÉCNICA: FONÉTICA ALEMANA AL SERVICIO DEL LEGATO</text>
+
+    <!-- Col 1 -->
+    <text x="18" y="54" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#881337">1. Vocales mixtas ([y], [ø])</text>
+    <text x="18" y="74" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Lengua en posición anterior ([i]/[e])</text>
+    <text x="18" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">con redondeo labial suave.</text>
+    <text x="18" y="108" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#1C1B19">• Evita deprimir la laringe para</text>
+    <text x="18" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#1C1B19">  imitar oscuridad (anti-Knödel).</text>
+    <text x="18" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">• Respeta duración larga vs. breve</text>
+    <text x="18" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">  (Bühne [yː] vs. müssen [ʏ]).</text>
+    <line x1="270" y1="38" x2="270" y2="174" stroke="#1C1B19" stroke-opacity="0.18" stroke-width="0.8"/>
+
+    <!-- Col 2 -->
+    <text x="288" y="54" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#881337">2. Consonantes anticipadas</text>
+    <text x="288" y="74" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Grupos iniciales ([ʃ], [ts], [pf])</text>
+    <text x="288" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">articulados justo antes del pulso.</text>
+    <text x="288" y="108" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#1C1B19">• La vocal tónica cae intacta</text>
+    <text x="288" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#1C1B19">  sobre el tiempo fuerte armónico.</text>
+    <text x="288" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">• Conserva el hilo continuo entre</text>
+    <text x="288" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">  sílabas (Miller: Singing Schumann).</text>
+    <line x1="540" y1="38" x2="540" y2="174" stroke="#1C1B19" stroke-opacity="0.18" stroke-width="0.8"/>
+
+    <!-- Col 3 -->
+    <text x="558" y="54" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" font-weight="700" fill="#881337">3. Knacklaut dosificado</text>
+    <text x="558" y="74" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Separación limpia entre vocales</text>
+    <text x="558" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">al inicio de morfema sin golpe duro.</text>
+    <text x="558" y="108" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#1C1B19">• Evita el choque glótico brusco</text>
+    <text x="558" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#1C1B19">  (glottal stroke) en frases líricas.</text>
+    <text x="558" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">• Usa micro-pausa o cierre suave</text>
+    <text x="558" y="156" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.2" fill="#57534E">  tipo coup de glotte elástico.</text>
+  </g>
+
+  <!-- PIE DE FIGURA -->
+  <line x1="36" y1="404" x2="844" y2="404" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="424" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-weight="600">Lectura histórica:</tspan> La oposición entre «Bel Canto italiano» y «escuela alemana pesada» es posterior; el padre moderno del
+  </text>
+  <text x="36" y="441" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-style="italic">Lied</tspan> aplicó directamente la fisiología vocal de Manuel García II a la poesía de Müller, Heine y Tieck.
+  </text>
+  <text x="36" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · ESCUELAS COMPARADAS (STOCKHAUSEN 1884 · STARK 1999 · MILLER 1999 · ODOM &amp; SCHOLLUM 1997)</text>
+</svg>
