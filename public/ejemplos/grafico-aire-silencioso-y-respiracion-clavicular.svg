@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="100%" height="auto" style="background:#FAF8F5; border:1px solid #DCD6CD; display:block;" role="img" aria-label="Comparación entre respiración clavicular, postura noble con toma silenciosa y respiro teatrale dramático">
+  <defs>
+    <pattern id="hatchBurg8" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#881337" stroke-width="0.85" stroke-opacity="0.22"/>
+    </pattern>
+    <pattern id="hatchDark8" width="6" height="6" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="460" fill="none" stroke="#1C1B19" stroke-width="0.8" stroke-opacity="0.25"/>
+
+  <text x="36" y="40" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="14" font-weight="700" fill="#1C1B19" letter-spacing="0.06em">FIG. 1 — TOMA DE AIRE SILENCIOSA, POSTURA NOBLE Y RESPIRO TEATRALE</text>
+  <text x="36" y="59" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-style="italic" font-size="12.5" fill="#57534E">Por qué elevar el esternón en postura noble no es respiración clavicular, y cuándo el jadeo audible daña la mucosa</text>
+  <line x1="36" y1="71" x2="844" y2="71" stroke="#1C1B19" stroke-width="0.7" stroke-opacity="0.3"/>
+
+  <!-- COLUMNA 1: CLAVICULAR -->
+  <g transform="translate(36, 90)">
+    <rect x="0" y="0" width="256" height="292" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="256" height="32" fill="url(#hatchDark8)"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="128" y="21" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.8" font-weight="700" fill="#1C1B19">I. RESPIRACIÓN CLAVICULAR</text>
+
+    <text x="16" y="58" font-family="'Newsreader', Georgia, serif" font-size="12" font-weight="700" fill="#1C1B19">Mecánica al inhalar</text>
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Hombros, clavículas y parte alta del</text>
+    <text x="16" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">pecho suben al tomar aire y caen al cantar.</text>
+    <line x1="16" y1="106" x2="240" y2="106" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="128" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Consecuencia glótica</text>
+    <text x="16" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">• Tensión en musculatura del cuello.</text>
+    <text x="16" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">• La laringe actúa como válvula</text>
+    <text x="16" y="176" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">  para frenar el aire (McCoy, 2019).</text>
+    <line x1="16" y1="196" x2="240" y2="196" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="218" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Resultado sonoro</text>
+    <text x="16" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Emisión soplada o estridente; jadeo</text>
+    <text x="16" y="250" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">audible que reseca el borde cordal.</text>
+    <text x="16" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" fill="#57534E">DISFUNCIONAL EN TODO REPERTORIO</text>
+  </g>
+
+  <!-- COLUMNA 2: POSTURA NOBLE + SILENCIO (DESTACADA) -->
+  <g transform="translate(312, 90)">
+    <rect x="0" y="0" width="256" height="292" fill="none" stroke="#881337" stroke-width="1.3"/>
+    <rect x="0" y="0" width="256" height="32" fill="url(#hatchBurg8)"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#881337" stroke-width="0.9"/>
+    <text x="128" y="21" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.8" font-weight="700" fill="#881337">II. POSTURA NOBLE Y TOMA MUDA</text>
+
+    <text x="16" y="58" font-family="'Newsreader', Georgia, serif" font-size="12" font-weight="700" fill="#881337">Alineación previa</text>
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Esternón elevado antes de cantar y</text>
+    <text x="16" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">hombros sueltos (Lamperti; Miller).</text>
+    <line x1="16" y1="106" x2="240" y2="106" stroke="#881337" stroke-opacity="0.2" stroke-width="0.8"/>
+
+    <text x="16" y="128" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Mecánica de entrada</text>
+    <text x="16" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">• Expansión en costillas 6–12.</text>
+    <text x="16" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">• Tracto y glotis abiertos sin fricción</text>
+    <text x="16" y="176" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">  audible ni succión forzada.</text>
+    <line x1="16" y1="196" x2="240" y2="196" stroke="#881337" stroke-opacity="0.2" stroke-width="0.8"/>
+
+    <text x="16" y="218" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#881337">Ventaja técnica</text>
+    <text x="16" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Preserva la humedad mucosa y deja</text>
+    <text x="16" y="250" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">la laringe lista para el ataque elástico.</text>
+    <text x="16" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="700" fill="#881337">BASE DEL APPOGGIO Y MEZZO RESPIRO</text>
+  </g>
+
+  <!-- COLUMNA 3: RESPIRO TEATRALE -->
+  <g transform="translate(588, 90)">
+    <rect x="0" y="0" width="256" height="292" fill="none" stroke="#1C1B19" stroke-width="1"/>
+    <rect x="0" y="0" width="256" height="32" fill="url(#hatchDark8)"/>
+    <line x1="0" y1="32" x2="256" y2="32" stroke="#1C1B19" stroke-width="0.8"/>
+    <text x="128" y="21" text-anchor="middle" font-family="'Cinzel', 'Noto Serif', Georgia, serif" font-size="10.8" font-weight="700" fill="#1C1B19">III. EL RESPIRO TEATRALE</text>
+
+    <text x="16" y="58" font-family="'Newsreader', Georgia, serif" font-size="12" font-weight="700" fill="#1C1B19">Contexto dramático</text>
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Frases acumulativas rápidas en Verdi</text>
+    <text x="16" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">o verismo con mínima pausa musical.</text>
+    <line x1="16" y1="106" x2="240" y2="106" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="128" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Condición de seguridad</text>
+    <text x="16" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">• Nunca subir hombros ni apretar.</text>
+    <text x="16" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">• Tomar solo un medio aliento rápido</text>
+    <text x="16" y="176" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">  manteniendo la base costal abierta.</text>
+    <line x1="16" y1="196" x2="240" y2="196" stroke="#1C1B19" stroke-opacity="0.14" stroke-width="0.8"/>
+
+    <text x="16" y="218" font-family="'Newsreader', Georgia, serif" font-size="11.5" font-weight="700" fill="#1C1B19">Límite clínico</text>
+    <text x="16" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">Si se vuelve hábito continuo, reseca</text>
+    <text x="16" y="250" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.4" fill="#57534E">la mucosa laríngea (Sataloff, 2017).</text>
+    <text x="16" y="274" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" fill="#1C1B19">RECURSO EXPRESIVO PUNTUAL</text>
+  </g>
+
+  <!-- PIE DE FIGURA -->
+  <line x1="36" y1="404" x2="844" y2="404" stroke="#1C1B19" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="36" y="424" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    <tspan font-weight="600">Lectura fisiológica:</tspan> La toma silenciosa no es capricho de etiqueta, sino señal de glotis relajada y faringe abierta; la postura
+  </text>
+  <text x="36" y="441" font-family="'Newsreader', 'Noto Serif', Georgia, serif" font-size="12" fill="#1C1B19">
+    noble mantiene el tórax alto de forma estable para que la expansión ocurra en las costillas inferiores, nunca en las clavículas.
+  </text>
+  <text x="36" y="459" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#78716C" letter-spacing="0.04em">ARS CANTORUM · RESPIRACIÓN Y ESCENA (LAMPERTI 1890 · MILLER 1986 · SATALOFF 2017 · MCCOY 2019)</text>
+</svg>
